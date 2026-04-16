@@ -1,0 +1,496 @@
+\documentclass[twoside,11pt,cleardoublepage=plain]{report}
+
+%Packages
+\usepackage[top=1in, bottom=1in, left=0.75in, right=0.75in]{geometry}
+\usepackage[version=4]{mhchem}
+\usepackage{balance}
+\usepackage{times,mathptmx}
+\usepackage{sectsty}
+\usepackage{lastpage}
+\usepackage[format=plain,justification=centering,singlelinecheck=false,font={stretch=1.125,small,sf},labelfont=bf,labelsep=space]{caption}
+\usepackage{float}
+\usepackage{fancyhdr}
+\usepackage{fnpos}
+\usepackage{pgffor}
+
+\usepackage{array}
+\newcolumntype{L}[1]{>{\raggedright\let\newline\\\arraybackslash\hspace{0pt}}m{#1}}
+\newcolumntype{C}[1]{>{\centering\let\newline\\\arraybackslash\hspace{0pt}}m{#1}}
+\newcolumntype{R}[1]{>{\raggedleft\let\newline\\\arraybackslash\hspace{0pt}}m{#1}}
+\newcolumntype{Y}{>{\centering\arraybackslash}X}
+
+\usepackage{pbsi}
+\usepackage{droidsans}
+\usepackage{charter}
+\usepackage[T1]{fontenc}
+\usepackage{setspace}
+\usepackage[raggedright]{titlesec}
+\usepackage[defaultlines=4,all]{nowidow}
+
+\usepackage{amsmath,wasysym}
+\usepackage{graphicx,wrapfig}
+\usepackage{inputenc}
+\usepackage{subfiles}
+\usepackage[table,xcdraw]{xcolor}
+\usepackage{xfrac}
+%%\usepackage{tikz}
+%%\usetikzlibrary{matrix,decorations.pathreplacing}
+%%\newcommand{\tikzmark}[1]{\tikz[overlay,remember picture] \node (#1) {};}
+
+\usepackage{multirow}
+\usepackage{tabularx}
+\usepackage[linktocpage=TRUE,hypertexnames=false,hidelinks]{hyperref}
+\usepackage[shortlabels]{enumitem}
+\usepackage{cleveref}
+\usepackage{tocloft}
+%% Condenses the ToC (aiming for 1 page max)
+\setlength\cftparskip{-2pt}
+\cftsetindents{chapter}{1em}{1.5em}
+\setlength\cftbeforechapskip{1pt}
+\setlength\cftaftertoctitleskip{2pt}
+%% Puts dots after every section and subsection
+%\renewcommand{\cftpartleader}{\cftdotfill{\cftdotsep}} % for parts
+\renewcommand{\cftchapleader}{\cftdotfill{\cftdotsep}} % for chapters
+%\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}} % for sections, if you really want! (It is default in report and book class (So you may not need it).
+
+
+\usepackage[english]{babel}
+\usepackage{pdfpages}
+\usepackage[shortcuts]{extdash}
+%% breakable dashes:
+%%  \-/ hyphen
+%%  \-- en-dash
+%%  \--- en=m-dash
+%% unbreakable dashes:
+%%  \=/ hyphen
+%%  \== en-dash
+%%  \=== em-dash
+
+%\usepackage[inner]{showlabels} %Useful for keeping track of label names: turn off by using the following (or deleting, I guess):
+%\usepackage[final]{showlabels}
+%\usepackage{showlabels,rotating}
+%\renewcommand{\showlabelsetlabel}[1]
+%{\begin{turn}{80}\showlabelfont #1\end{turn}}
+
+\usepackage{soul}
+
+\newcommand{\hlc}[2][lightgray]{{%
+    \colorlet{foo}{#1}%
+    \sethlcolor{foo}\hl{#2}}%
+}
+% Needed for toggling Student/TA/Instructor modes
+\usepackage{etoolbox}
+
+\usepackage{siunitx}
+% Chemistry
+\DeclareSIUnit\molar{\mole\per\cubic\deci\metre}
+\DeclareSIUnit\Molar{\textsc{M}}
+\DeclareSIUnit\torr{torr}
+\DeclareSIUnit\atm{atm}
+\DeclareSIUnit\calorie{cal}
+% SI Setup will go with whichever is last:
+% Horizontal Fraction Bar (using amsmath tfrac)
+\sisetup{
+  per-mode=fraction,
+  fraction-function=\tfrac
+}
+% Diagonal fraction bar
+\sisetup{per-mode=symbol}
+%% Or disable both to get the -1 superscripts. 
+% ----------------------------------------------
+
+%% It looks nice if MicroLab instructions are set into gray boxes. This creates that command:
+\newcommand{\ulab}[1]{\colorbox{gray!20}{#1}}
+
+%% Remove Paragraph Indents
+\setlength{\parindent}{0pt}
+
+%% Builds brackets on minipage for call-outs
+\newcommand\BrCallout[2]{%
+  \par\smallskip
+   \noindent\makebox[\textwidth][r]{$\text{#1}\left\{
+    \begin{minipage}{0.85\textwidth}
+    #2
+    \end{minipage}
+  \right.\nulldelimiterspace=0pt$}\par\smallskip
+}    
+
+%% Because a lot of tables are reproduced from the appendices in other labs, we don't want to update them in more than one place. This function allows for the text to be re-used (transcluded).
+\makeatletter
+\newcommand*{\labeltext}[2]{%
+  \begingroup
+    \def\@currentlabel{#2}%
+    \label{#1}%
+  \endgroup
+  #2%
+}
+\makeatother
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Update these fields annually
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\semesterYear}{2026}
+\newcommand{\semesterDate}{Fall 2026}
+\newcommand{\semesterCourseShort}{Chemistry 132}
+% The datenumber package allows us to generate all
+%    of the dates for each week of lab relative to
+%    this starting date. The setdate line below should
+%    have the date of the first Tuesday of lab.
+%    Example:  \setdate{2026}{08}{25}
+\usepackage{datenumber}
+\setdate{2026}{08}{25}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Choose whether this is for Student/TA/Instructor
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newtoggle{TAManual}
+\newtoggle{InstructorManual}
+% For Student: set both to FALSE. 
+\togglefalse{TAManual}
+\togglefalse{InstructorManual}
+% Just a little check to make sure things don't break. 
+\iftoggle{InstructorManual}{%
+	\toggletrue{TAManual}
+}{}
+% Instructors:
+\iftoggle{InstructorManual}{%
+	\newcommand{\semesterCourse}{\semesterCourseShort\\Instructor Manual}
+}{%
+	\iftoggle{TAManual}{%
+		\newcommand{\semesterCourse}{\semesterCourseShort\\TA Manual}
+	}{%
+		\newcommand{\semesterCourse}{\semesterCourseShort\\ Manual}
+
+	}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\titleformat{\chapter}{\normalfont\huge}{\thechapter.}{20pt}{\huge\uppercase}
+
+\pagestyle{fancy}
+\fancyhead{} % clear all header fields
+\fancyhead[RO,LE]{\slshape \rightmark}
+\fancyhead[LE,RO]{\slshape \leftmark}
+\fancyfoot{} % clear all footer fields
+\fancyfoot[RO,LE]{\thepage}
+\fancyfoot[CO,CE]{\sc\semesterCourse}
+\fancyfoot[RE,LO]{\semesterDate}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\renewcommand{\chaptermark}[1]{\markboth{\thechapter.\space#1}{}} 
+
+%% Make the chapter pages fancy, too. 
+\makeatletter
+\let\ps@plain\ps@fancy
+\makeatother
+
+
+
+%% Intentionally Blank Pages
+\makeatletter
+    \def\cleardoublepage{\clearpage%
+        \if@twoside
+            \ifodd\c@page\else
+                \hfill
+                \begin{center}
+                \Large\sc{This page intentionally left blank.}
+                \end{center}
+                \vspace{\fill}
+                \newpage
+                \if@twocolumn\hbox{}\newpage\fi
+            \fi
+        \fi
+    }
+\makeatother
+
+%% Create a Chapter without a Chapter Page
+\makeatletter
+\newcommand{\unchapter}[1]{%
+  \begingroup
+  \let\@makechapterhead\@gobble % make \@makechapterhead do nothing
+  \chapter{#1}
+  \thispagestyle{fancy}
+  \endgroup
+}
+\makeatother
+
+%% Create a Chapter in ToC without linebreak
+\makeatletter
+\newcommand{\unbreakchapter}[1]{%
+  \begingroup
+  \addtocounter{chapter}{1}
+  \addcontentsline{toc}{chapter}{\numberline{\thechapter}#1}
+  \section*{\thechapter. #1}
+  \markboth{\thechapter. #1}{}
+  \endgroup
+}
+\makeatother
+
+%% Create Ability to Make Instructor/TA Manuals with extra pages
+%% The extra pages are extra-numeral (no page numbers)
+\newcounter{mypagecount}% create a new counter
+\setcounter{mypagecount}{0}% set it to something just in case
+\newenvironment{interlude}[1][\unskip]{% create a new environment for the unnumbered section(s)
+% use the same style for subsequent pages in the unnumbered section
+  \clearpage\thispagestyle{empty}% we want this page to be empty (adjust to use a modified page style)
+  \clearpage\pagestyle{empty}
+  \setcounter{mypagecount}{\value{page}}% use the new counter we created to hold the page count at the start of the unnumbered section
+  }{%
+  \cleardoublepage
+  \setcounter{page}{\value{mypagecount}}% restore the incremented value to the official tally of pages so the page numbering continues correctly
+  }
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Very complicated thing to do both TA and Instructor Manual Stuff
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\TAInstructor}[2]{%
+\iftoggle{TAManual}{%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Beginning of TA Manual Resources  %%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{interlude}[Instructor Resources]
+#1
+\end{interlude}
+	\iftoggle{InstructorManual}{%
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+	%% Beginning of Instructor Manual Resources  %%
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+	\begin{interlude}[TA Resources]
+	#2
+	\end{interlude}
+	}{%
+	}%
+}{%
+}%
+}
+
+
+\begin{document}
+
+\pagenumbering{roman}
+
+\begin{titlepage}
+    \begin{center}
+        \vspace*{1cm}
+        \Huge{\sc{\semesterCourse}}
+        \smallbreak
+        \hrule
+        \vspace{0.5cm}
+        \LARGE{\semesterDate}
+        
+        \vfill{}
+        
+    \end{center}
+    
+    
+Dear \semesterCourseShort\ Student,\\
+
+Welcome to the one semester Accelerated General Chemistry Laboratory.  This notebook is required reading for this course.  The experimental work will begin with the first laboratory session as listed in the schedule after this cover page.  Please read carefully the course overview given in the first section of this book as you prepare your lab reports and complete the pre-lab assignments.  The Appendices provide specific details on various laboratory procedures and methods of data analysis that will be used throughout the semester. 
+
+\flushright{The Chemistry Department}
+
+\vspace{6cm}
+
+\end{titlepage}
+
+%% End of Title Page
+
+%% Start of Table of Contents
+\renewcommand*\contentsname{Table of Contents}
+\setlength\cftbeforechapskip{1pt}
+\setlength\cftbeforesecskip{2pt}
+\setlength\cftbeforepartskip{8pt}
+
+\setcounter{tocdepth}{1}
+\tableofcontents
+\addtocontents{toc}{~\hfill\textbf{Page}\par}
+%% End of ToC
+
+%% Reset the paragraph spacing
+\setlength\parskip{0.75em}
+
+%% Typically we print TA then Instructor, but for the initial 
+%%   Introduction, we want Instructor then TA, so there are 
+%%   two commands here that seem backwards (since they are). 
+\TAInstructor{%
+}{% 
+This is an Instructor Manual}
+
+\TAInstructor{%
+\graphicspath{{IntroPagesTA//}}
+\subfile{IntroPagesTA/IntroductionPagesTA}
+}{% 
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Beginning of Course Overview  %%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\addcontentsline{toc}{part}{Course Overview}
+\renewcommand{\thechapter}{\Alph{chapter}}%
+
+\subfile{IntroPages132/IntroductionPagesChem1322026}
+\graphicspath{{IntroPagesShared//}}
+\subfile{IntroPagesShared/IntroductionPagesShared}
+\cleardoublepage
+
+%% Need to make sure that the new numbering starts on a right-side page
+\pagenumbering{arabic} 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Beginning of List of Experiments  %%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%% Labs should have \section*{}
+
+%% Need to reset the Chapter Counters
+%% With the Lab 0, we wanted to have the first lab be 0. 
+\setcounter{chapter}{-1}
+\renewcommand{\thechapter}{\arabic{chapter}}
+\addcontentsline{toc}{part}{Experiments}
+
+%% Lab 0 (First Lab does not need a \cleardoublepage)
+\graphicspath{{LabNotebook//}}
+\subfile{LabNotebook/labNotebook}
+
+%% Lab 1
+\cleardoublepage
+\graphicspath{{netIonicEquations//}}
+\subfile{netIonicEquations/NetIonicEquations}
+\TAInstructor{%
+\subfile{flameTest/TA-Notes}
+}{%
+This is an Instructor Manual. 
+}
+
+%% Lab 2
+\cleardoublepage
+\graphicspath{{Q1//}}
+\subfile{Q1/Q1m}
+\TAInstructor{%
+\subfile{Q1/TA-Notes}
+}{%
+This is an Instructor Manual. 
+}
+
+%% Lab 3
+\cleardoublepage
+\graphicspath{{CrystalSynthesis//}}
+\subfile{CrystalSynthesis/SynthesisOfUnknownCrystals}
+\TAInstructor{%
+\subfile{CrystalSynthesis/TA-Notes}
+}{%
+This is an Instructor Manual. 
+}
+
+%% Lab 4
+\cleardoublepage
+\graphicspath{{Q3//}}
+\subfile{Q3/Q-3}
+\TAInstructor{%
+\subfile{Q3/TA-Notes}
+}{%
+This is an Instructor Manual. 
+}
+
+%% Lab 5
+\cleardoublepage
+\graphicspath{{Q1-3//}}
+\subfile{Q1-3/Q1-3}
+d\TAInstructor{%
+\subfile{Q1-3/TA-Notes}
+}{%
+This is an Instructor Manual. 
+}
+
+%% Lab 6
+\cleardoublepage
+\graphicspath{{VinegarTitration//}}
+\subfile{VinegarTitration/Vinegar_Titration}
+
+%% Lab 7
+\cleardoublepage
+\graphicspath{{IonExchange//}}
+\subfile{IonExchange/IonExchange_1322023}
+
+%% Lab 8
+\cleardoublepage
+\graphicspath{{AtomicAbsorption//}}
+\subfile{AtomicAbsorption/AtomicAbsorption}
+
+%% Lab 9
+\cleardoublepage
+\graphicspath{{percentWater//}}
+\subfile{percentWater/PercentWater}
+
+%% Lab 10
+\cleardoublepage
+\graphicspath{{KMnO4-colorimetric//}}
+\subfile{KMnO4-colorimetric/KMnO4_Titration}
+
+%% Lab 11
+\cleardoublepage
+\graphicspath{{crystalViolet//}}
+\subfile{crystalViolet/CrystalViolet}
+\cleardoublepage
+
+%% Lab 12
+\cleardoublepage
+\graphicspath{{CrystalSummary//}}
+\subfile{CrystalSummary/CrystalSummary}
+\cleardoublepage
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Beginning of Appendices  %%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%% Need to reset the Chapter Counters
+\setcounter{chapter}{0}
+\renewcommand{\thechapter}{\Roman{chapter}}
+\renewcommand\thesection{\Alph{section}}
+\addcontentsline{toc}{part}{Appendices}
+\titleformat{\section}{\normalfont\Large\bfseries}{\thechapter.\thesection.}{0.5em}{}
+\titleformat{\subsection}{\normalfont\large\bfseries}{\thechapter.\thesubsection.}{0.5em}{}
+
+%% Appendices should have \section{} (no star) 
+%% Shortest Fix for Headings to lose number is to force them;
+%%  this is done within the Appendix files. 
+\pagenumbering{arabic} 
+\renewcommand*{\thepage}{A-\arabic{page}}
+
+%% Appendix I: Qualitative Labs (First Appendix does not need a \cleardoublepage)
+\graphicspath{{Appendix_I//}}
+\subfile{Appendix_I/Appendix_I}
+
+%% Appendix II: Quantitative Labs
+\cleardoublepage
+\graphicspath{{Appendix_II//}}
+\subfile{Appendix_II/Appendix_II}
+
+%% Appendix III: Proper Laboratory Technique
+\cleardoublepage
+\graphicspath{{Appendix_III//}}
+\subfile{Appendix_III/Appendix_III}
+
+
+%% Post-Appendix Stuff
+\cleardoublepage
+\includepdf{RoomLayout.pdf}%front/odd
+\markboth{Lab Lecture Notes: Use these pages for any notes.}{}
+~\newpage%even
+~\newpage%odd
+~\newpage%even
+~\newpage%odd
+~\newpage%even
+~\newpage%odd
+\includepdf{periodicTable.pdf}%back/even
+%%IncludePDF often creates a new extra page at the end. You can remove it after the PDF is printed to save a blank page being printed and keeping the Periodic Table on the back page.
+
+\end{document}
+

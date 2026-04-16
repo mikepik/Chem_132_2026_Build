@@ -1,0 +1,212 @@
+\documentclass[../2017_127Master.tex]{subfiles}
+
+\begin{document}
+
+\chapter[Ion Exchange]{Ion Exchange Titration of \\Unknown Crystals}
+
+\section*{Introduction}
+\addtocounter{section}{1}
+
+The following pages will present background and procedural information first for the Ion Exchange Titration method, and in the next experiment, the Atomic Absorption Spectroscopy method is described, which is done in CHEM 132 only. The \textbf{main objective} of this experiment is to determine the percent K and Fe present in the unknown crystals via ion exchange titration.
+
+\subsection{Ion Exchange Column}
+
+\begin{wrapfigure}{r}{2.6in}
+ \centering
+ \includegraphics*[width=2.5in, trim=0.00in 0.00in 0.00in 0.11in]{image1}
+\caption{Ion Exchange Column set-up on a ring stand.\label{fig:IEcolumn}}
+\end{wrapfigure}
+
+
+Certain materials called ion-exchange resins consist of rather large molecules which contain ionizable groups.  The resins are solids, insoluble in water, usually granular in texture, which when added to water swell to form a slurry.  The ionizable group on the resin ionizes in the presence of water, a process represented by equation \eqref{eq:deprotonIEResin} for a resin containing a sulfonic acid group (-SO${}_{3}$H).
+
+\begin{equation}
+\ce{R-SO3H + H2O -> R-SO3- H3O+}\label{eq:deprotonIEResin}
+\end{equation}
+
+R represents the large insoluble resin molecule to which a sulfonic acid group is chemically bonded, \ce{H3O+} represents the hydronium ion that is bound to the resin sulfonate ion.  This particular type of resin is called a cation exchange resin, for reasons described later.  The chemical form of the resin represented by the right hand side of equation \eqref{eq:deprotonIEResin} is called its acid form because of the bound \ce{H3O+} group.
+
+An ion exchange column (Figure \ref{fig:IEcolumn}) is prepared for use by pouring a slurry of the resin in water into a vertical plastic column equipped with a porous plug at the bottom.  This plug retains the water soaked resin while allowing excess water to flow out.  Once the water soaked resin is in the column the solution level should not be allowed to go below the top of the resin bed.
+
+ If an aqueous solution of a salt such as KCl (\ce{K+} + \ce{Cl-}) is poured into the resin filled column, the KCl solution will displace solution surrounding the resin and a volume of liquid equal to the volume of added KCl solution will elute from the bottom of the column.  In the process, as the KCl solution passes down the column, \ce{K+} ions displace (exchange with) \ce{H3O+} ions and aqueous HCl (\ce{H3O+} + \ce{Cl-}) elutes from the column (equation \eqref{eq:IE}).
+
+\begin{equation}
+\ce{R-SO3- H3O+ + K+ -> R-SO3- K+ + H3O+}\label{eq:IE}
+\end{equation}
+
+Thus the solution coming out of the column (eluate) will contain a quantity of \ce{H3O+} ions equal to the number of \ce{K+} ions that were added to the column.  If enough \ce{K+} ions are added, all of the acid form of the resin will be converted to the potassium form and at that point the resin will become incapable of exchanging any more \ce{H3O+} for \ce{K+} ions.  However, it is possible to restore the resin completely to its acid form by pouring an aqueous solution of HCl into the \ce{K+} saturated column.  As the HCl solution passes down the column, the \ce{H3O+} ions displace the bound \ce{K+} ions and the reaction represented by equation \eqref{eq:IE} is reversed with aqueous KCl eluting from the column.  Other cations such as \ce{Na+}, \ce{Li+}, \ce{Ca^{2+}} etc. will exchange with the resin bound \ce{H3O+} ions in a manner similar to that of \ce{K+} - hence the term cation-exchange resin.  Anion-exchange resins are also available, but will not be used in this experiment.
+
+\subsection{Determining Percent Potassium in the Unknown Crystals After Using Ion Exchange}
+
+When a weighed quantity of your unknown crystals is dissolved in water, the salt dissociates into ions according to equation \eqref{eq:xtalDissolve}.
+
+\begin{equation}
+\ce{K_{x}Fe(C2O4)_{y}.zH2O -> x K+(aq) + Fe(C2O4)_{y}^{-x} + z H2O(l)}\label{eq:xtalDissolve}
+\end{equation}
+
+Recall that $x$, $y$ and $z$ are numbers yet to be determined.  If this solution is passed down a column containing a cation exchange resin in the acid form, the \ce{K+} ions will replace the resin bound \ce{H3O+} ions according to equation \eqref{eq:IE2} (which is the same as equation \eqref{eq:IE}, but with explicit coefficients).
+
+\begin{equation}
+\ce{x R-SO3- H3O+ + xK+(aq) -> x R-SO3- K+ + x H3O+(aq)}\label{eq:IE2}
+\end{equation}
+
+Thus, for each mole of \ce{K+} added to the column one mole of \ce{H3O+} elutes from the column.
+
+\begin{equation}
+\ce{mol K+(aq) added = mol H3O+(aq) eluted}\label{eq:eqmolKH}
+\end{equation}
+
+If the eluted solution is titrated with standard NaOH the moles of \ce{H3O+} in the solution eluted from the column (hence moles of \ce{K+} added to the column) can be determined.  Once the number of moles of \ce{K+} in the weighed sample of green salt has been determined the mass of \ce{K+} can be calculated.  (Atomic weight of K is 39.10 g/mol.)  Since the mass of the green salt sample used in the experiment is known, the percentage of potassium in the salt can be determined by a simple ratio of the masses.
+
+\subsection{Determining Percent Iron in the Unknown Crystals Using Ion Exchange}
+
+An examination of equation \eqref{eq:xtalDissolve} indicates that the solution which elutes from the column contains \ce{Fe(C2O4)_{y}^{-x}} as well as the \ce{H3O+} that is the result of the exchange with the \ce{K+}.  When the eluted solution is titrated with standard NaOH the reaction that occurs first is given by equation \eqref{eq:acidbase}, which is the basis for the determination of potassium described above.
+
+\begin{equation}
+\ce{H3O+(aq) + OH-(aq) -> 2 H2O(l)}\label{eq:acidbase}
+\end{equation}
+
+After all of the acid is neutralized in the titration, further addition of NaOH results in the reaction represented by equation \eqref{eq:ironhydroxide}.
+
+\begin{equation}
+\ce{Fe(C2O4)_{y}^{-x} + 3 OH-(aq) -> Fe(OH)3(s) + y C2O4^{2-}}\label{eq:ironhydroxide}
+\end{equation}
+
+The \ce{Fe(OH)3(s)} precipitates from the solution as a reddish-brown gelatinous precipitate.  Equation \eqref{eq:ironhydroxide} indicates that 3 moles of \ce{OH-} are required to react with each mole of Fe in the salt.  Using equation \eqref{eq:ironhydroxide}, you can determine the number of moles of iron in the salt.  The mass of iron can then be calculated (atomic weight of iron is 55.85 g/mol) as well as the percent by weight of iron in the green salt.
+
+\begin{figure}
+\centering
+ \includegraphics*[width=\linewidth]{ionExchangeSteps}
+\caption{Steps involved in the ion exchange and titration analysis.\label{fig:IEsteps}}
+\end{figure}
+
+\subsection{The Titration Curve}
+
+When the eluent from the ion-exchange column is titrated with standard NaOH using a glass electrode connected to the pH input on the MicroLab interface box to follow the course of the reaction, a titration curve similar to Figure \ref{fig:IEsteps} is obtained.  Two titrimetric equivalence points are obtained; the first, after the addition of V${}_{1}$ mL of NaOH and the second after V${}_{2}$ mL of NaOH have been added.  The first equivalence point represents the complete neutralization of \ce{H3O+} (equation \eqref{eq:acidbase}) and the second represents the complete precipitation of Fe(OH)${}_{3}$ (equation \eqref{eq:ironhydroxide}).  Thus, from a single pH titration curve of a weighed sample of the unknown crystals, which has been passed through a cation exchange resin, it is possible to determine both \% K and \% Fe in the compound.
+
+\subsection{Purpose of this Experiment}
+\textit{Students are expected to be able to write a purpose for this experiment after reading and preparing their lab.}
+
+\subsection{Learning Objectives}
+\begin{itemize}
+\item Students will be able to properly quantitatively clean/rinse glassware.
+\item Students will be able to charge and use an ion exchange column.
+\item Students will be able to properly measure using volumetric and graduated glassware.
+\item Students will use uncertainty to dictate significant figures in reporting answers. 
+\end{itemize}
+
+\subsection{Apparatus}  
+Ion-exchange column (Bio Rad Econo-Column Cat. No. 737-1222) packed with about 1.1 grams of Bio Rad AG 50 W-X2 100-200 mesh analytical grade cation exchange resin, 10 mL graduated cylinder, pHydrion paper, mg electronic top-loader and analytical balances, 50 mL beaker, 2-150 mL beakers, buret, short stem funnel, MicroLab interface with attached combination pH electrode, buret clamps, magnetic stirrer motor, stirrer bar.
+
+\subsection{Chemicals}
+Standard NaOH that is about 0.1000 M, buffer solution for 
+pH electrode calibration, 1 M HCl to convert column to its acid form, students' green 
+salt.
+
+\fbox{%
+	\parbox{\linewidth}{%
+\vspace{-0.5em}
+\subsection{Safety Precautions}
+
+Safety goggles must be worn in the lab at all times.  Any skin contacted by chemicals should be washed immediately.
+
+\begin{enumerate}
+\item All solutions used in this experiment may be safely discarded down the drain.
+
+\item The computer and attached interface are expensive and delicate instruments.  If solutions spill on them wipe up the spill immediately.
+
+\end{enumerate}
+	}%
+}
+
+\section*{Procedural Notes}
+\addtocounter{section}{1}
+\setcounter{subsection}{0}
+
+\begin{enumerate}[label=\textbf{Note \arabic*}]
+
+\item Mount the ion-exchange column vertically on a ring stand using a utility clamp (Figure \ref{fig:IEcolumn}).  The column must always be filled with liquid up to or above the top of the resin so air pockets cannot form in the resin bed.\label{note1}
+
+\item When you receive the column it will be acidified, i.e. an acid (HCl) has been added to insure that all of the resin is in its acid form.  It is absolutely necessary to rinse out all of this acid before adding the green crystal solution to insure that only resin-bound acid is in the column.  Be sure that the stopcock at the end of the column is also completely rinsed so that no acid remains trapped there.  In addition, never allow the liquid level to fall below the top of the resin, which may cause the resin column to dry out and subsequently invalidate your results.\label{note2}
+
+\item During the time the solution of green salt and rinses are moving down the column, the \ce{K+} ions from the green salt are exchanging with the \ce{H3O+} of the resin (equations \eqref{eq:IE} and \eqref{eq:IE2}).  \label{note3}
+
+\item As the HCl solution moves down the column, the \ce{H3O+} ions of the acid exchange with the \ce{K+} ions bound to the resin (the reverse of equation \eqref{eq:IE}).  This regenerates the resin to the acid form so that the column will be ready for the next student.\label{note4}
+
+\item Be alert!  Watch the graph on the screen to foresee equivalence points (Figure \ref{fig:IEsteps}, page \pageref{fig:IEsteps}).  Make smaller additions of the NaOH solution as you approach each equivalence point! \label{note5}
+
+\end{enumerate}
+
+\section*{Experimental Procedure}
+\addtocounter{section}{1}
+\setcounter{subsection}{0}
+
+This experiment should be started at the beginning of the laboratory period in order to complete it in one period.
+
+\begin{enumerate}
+\item  Check out an ion exchange column from the storeroom and mount it on a ring stand (\ref{note1}).  It is important to make sure that the resin bed is filled with liquid at all times.
+
+\item  Using a clean 10 mL graduated cylinder, add 10 mL of 1 M HCl to the column and collect the eluate in a small beaker.  After about 5 mL has eluted from the column use a piece of pHydrion paper to check the pH of the eluate flowing from the end of the column (\textbf{record your observations in your lab notebook}).  It should be distinctly acidic (pH $<<$ 7).  If it is not the case, consult your instructor.
+
+\item  After the 10 mL of HCl has been added, and the top of the solution has dropped to the top of the resin, use a clean 10 mL graduated cylinder to add 5 mL of RO water to the column (\ref{note1}).  Repeat this rinse procedure twice (\ref{note2}).
+
+\item  When the level of water in the \textbf{third rinse} has dropped to the level of the top of the resin, test a drop of eluate with pHydrion paper to confirm that the pH is about that of RO water (\ref{note2}).  If the eluate is still acidic, continue to rinse until it is about the pH of RO water.  \textbf{Record all observations in your notebook.}
+
+\item  There will be some waiting time accompanying the rinse procedure; make good use of this time by looking ahead and preparing everything that will be needed for this experiment.
+
+\item  Tare a clean, dry empty 50 mL beaker on a 0.1 mg balance and record the zero value in your notebook.  \textit{Remove the beaker from the balance} and add an estimated amount between 0.155 and 0.165 grams of unknown crystals (\textbf{not} those that have been dehydrated) to the beaker.  Return the beaker to the balance and note the weight.  If you need more or less of the sample, \textit{remove the beaker from the balance} and make the appropriate adjustment to the amount of unknown crystals.  \textbf{Record the final mass the nearest 0.0001 g in your notebook}.  Do not exceed 0.165 g and remember chemicals are not added to or removed from a container when the container is in the balance compartment.  
+
+\item  Using the 10 mL graduated cylinder add 4 mL of RO water to the sample of green salt and gently swirl the beaker until the unknown salt is completely dissolved.
+
+\item  Place a clean 150 mL beaker under the ion exchange column and quantitatively transfer the solution of green salt to the column.  Collect the eluate in the 150 mL beaker.
+
+\item  Rinse the beaker that you just emptied onto the column with 4 mL of RO water and when the level of liquid in the column has dropped to the top of the resin, pour this rinse water into the column.  Repeat this rinse procedure with two more 4 mL RO water rinses (\ref{note3}), waiting each time until the liquid level in the column has dropped to the top of the resin level before adding more liquid to the column.  When the last rinse has dropped to the top of the resin, close the stopcock.  After the last rinse has eluted from the column, the original unknown crystal solution will have been flushed through the column and the eluate solution in the beaker will be ready for titration. 
+
+ \item Set-up the drop-dispenser and counter as shown in Figure \ref{fig:dropDispenser}.
+ 
+  \begin{figure}[H]
+ \centering
+\includegraphics[scale=1]{../HCA/dropdispenser} 
+]\caption{Drop Dispenser for MicroLab with the drop counter mounted below.\\ \textbf{The black knob} is for controlling the drop rate.\\ \textbf{The blue stopcock} is for turning the dropping on/off only.}
+ \label{fig:dropDispenser}
+\end{figure}
+
+ \item Set up a titration assembly and calibrate the pH electrode with buffer solutions (pH 4.00 and pH 7.00) following the procedure outlined in \nameref{AppLabTechnique}.  Only add the pH electrode at this point. 
+
+ \item Obtain about 30 mL of standard approximately \textbf{0.1000 M }NaOH (\textbf{record exact molarity}) in a clean dry 50 mL beaker.  Turn the blue stopcock to the fully open state, and then adjust the black knob so that any solution poured through the drop dispenser flows in a steady stream out the bottom. After rinsing the drop dispenser three times with small amounts (about 5 mL portions) of the solution, rotate the black knob until \textbf{the dropping rate is approximately one drop every two seconds}.  If the dropping rate is much higher, then your data will be too noisy.  You can fill the reservoir as high as you feel comfortable, and while the titration is running, you should watch the reservoir and top off the volume as needed.  In order to fill, it will be necessary to obtain a second 30 mL of standard NaOH in the 50 mL beaker.  Place a ribbed watch glass over the top of the reservoir, and a regular watch glass over the top of the 50 mL beaker of excess NaOH. 
+ 
+ \item \textbf{From this point on, do not adjust the dropping rate of your apparatus. Do not touch the black knob again until you go to clean up at the end of the day.}
+
+ \item Place a stir plate on the ring stand and rotate, raise, lower, and/or adjust in/out the drop dispenser and the drop counter with a waste beaker under the set-up. As shown in Figure \ref{fig:dropDispenser}, the pH probe is shown placed inside of the drop counter. In the MicroLab software, add the sensor: \textbf{Counter} and set it to \textbf{Count Continuously}.
+ 
+ \item \textbf{Calibrate the Drop Counter.} Using the same balance for all weighings, obtain the mass of an empty weigh boat. Return to the titration apparatus, and press \textbf{Start} on the MicroLab to begin counting the number of drops. \textbf{Open the blue stopcock} to allow approximately 50 drops (it does not need to be 50... going over is fine). Obtain the mass of the weigh boat with the NaOH. You can return this weigh boat (with the water inside), to the apparatus to do a second trial. Click on \textbf{Restart Experiment} (no need to save the data), and allow another 50 drops or so to go into the weigh boat and then re-weigh. The volume of the drops will be calibrated by knowing the relationship between the mass of the NaOH and the volume. You may assume that the density of the dilute NaOH solution is equal to that of pure water (1.000~g/mL). Fill in this first part of the template spreadsheet at this point to determine the average drops/mL. If the error between your two trials is greater than 5 ppt, then do a third calibration run.
+ 
+ \item On MicroLab, add a \textbf{Formula} to convert between the drop count and volume in mL. This needs to be done using the mouse to click on the symbol buttons on the screen (i.e. do \textit{not} press the subtraction key on the keyboard; you must click on the button on the screen with the subtraction sign). Call this formula \textbf{Volume} and set the units to \textbf{mL}. If the average number of drops per mL is called $D$, then enter your formula as follows. Be sure to replace $D$ with whatever the actual number of drops per mL from your spreadsheet to at least 4 significant figures. \textit{Note: the -1 in the formula is because the data is being recorded while the current drop is still in the air!}
+ 
+ \begin{equation}
+ (\text{counterCnt} - 1) / D
+ \end{equation}
+
+ \item At this point, your MicroLab set-up should have two sensors (pH meter and drop count), and one formula called Volume. Click and drag the pH to the y-axis and the Volume to the x-axis. Drag these to the spreadsheet view in MicroLab, as well. 
+ 
+ \item Double-click the ``Read Sensors'' text in the lower-left corner of the MicroLab window. Verify that data is set to take data each time the drop count increases. 
+ 
+ \item  Transfer the 150 mL beaker containing the eluate from the ion exchange column to the surface of the magnetic stirrer to be used in the titration.  Position the pH electrode in the beaker (Figure \ref{fig:uLabTitSetup}, page \pageref{fig:uLabTitSetup}) and add enough RO water to immerse the electrode bulb in solution (\nameref{AppLabTechnique} Section \ref{performTitration}, page \pageref{performTitration}).  Be sure the stir bar will not damage the glass bulb of the electrode. 
+
+ \item Turn the stir plate on to create a stirring rate that is fast enough to create a divot in the center of the solution's surface, but not fast enough to generate a tornado-like vortex.  Place the glass electrode in solution and adjust the height so that the bulb and liquid junction of the glass electrode are completely submerged and the stir bar does not hit the electrode.  
+ 
+ \item \textbf{Obtain instructor or TA permission before beginning your titration.} At this point, use RO water to rinse any drops off of the pH probe and the walls of the beaker. 
+ 
+ \item Follow the procedure for pH titrations in \nameref{AppLabTechnique}. The titration curve for this experiment should exhibit two equivalence points. Continue the titration to about 15 mL beyond the second equivalence point (about 35 mL total). The last few data points should have pH values in the range of 11--12. Consult with your instructor to review the titration curve to determine if the process should be repeated in order to obtain a better data set.  \textbf{Before you begin any data analysis}, be sure to save your data with a unique name such as: \textit{section\_initials\_experiment} on your flash drive, Google Drive, or your e-mail.  Record the file name and location in your notebook, as well as a sketch of the titration curve with approximate values and units for both axes.
+
+\item \textbf{ }Before you return the ion exchange column to the front bench, place a beaker (not the same as your sample beaker) under the ion exchange column and pour 10 mL of 1.0 M HCl into the column (\ref{note4}).  Let the HCl drain to the top of the resin and then cap the end of the column.  The column is now regenerated and can be returned. 
+\end{enumerate}
+
+\begin{figure}
+ \centering
+ \includegraphics*[width=6.27in, height=4.77in, keepaspectratio=false]{image3}
+ \label{fig:IEtitCurve}
+ \caption{Example potentiometric titration curve for ion exchange eluate.}
+\end{figure}
+
+\end{document}

@@ -1,0 +1,172 @@
+\documentclass[../2018_132Master.tex]{subfiles}
+
+
+\begin{document}
+ 
+\chapter[Atomic Absorption]{Atomic Absorption of Unknown Crystals}
+
+\section*{Introduction}
+\addtocounter{section}{1}
+
+ In an earlier experiment, a complex salt of unknown composition was made. This experiment involves determining both the percent potassium (K) and percent iron (Fe) in a known mass of the complex salt.  This will be done using two independent methods found in this experiment and the previous experiment.  The following pages will present background and procedural information for Atomic Absorption (AA) Spectroscopy. The instructions for ion exchange are found in the previous experiment. The objective for this experiment is to determine the percent K and Fe in the unknown crystals via atomic absorption spectroscopy.
+
+ 
+
+ \textbf{Atomic Absorption:}  Atomic absorption is the process that occurs when an atom in its ground state absorbs energy in the form of light and forms an excited state atom.  Because of the quantum mechanical nature of atoms and their electrons, the light that is absorbed by atoms to excite them must be \textit{exactly} equal to energy spacing of the electron orbitals of the atom.  Because each atom on the periodic table has a slightly different energy spacing of its electron orbitals, the light absorbed by each atom has a unique energy.  This amazing property of the atom allows us to identify each element by the energy of the light it absorbs.  Since there is a relationship between the energy of light and its wavelength:
+ 
+\begin{equation} \label{GrindEQ__1_} 
+E=h\nu =\frac{hc}{\lambda }  
+\end{equation} 
+
+each element can be identified by the wavelength ($\lambda$) of light it absorbs.  
+
+\begin{figure}[b]
+ \centering
+ \includegraphics*[width=4in]{AAschematic}
+ \caption{Simplified drawing of a basic flame AA system.}
+ \label{fig:AAschematic}
+\end{figure}
+
+
+ This idea of atomic absorption can be applied to the quantitative measurement of elemental concentrations as well.  Since the amount of light energy absorbed at any given wavelength will increase as the number of atoms of the selected element in the light path increases, the concentration of the element can be determined by measuring the absorption of light at a specific wavelength.   This is the principle of modern AA spectroscopy.
+
+ 
+
+ The basic instrumentation for atomic absorption is shown in Figure \ref{fig:AAschematic}.  There must be a light source that produces light of a specific wavelength.  The light source used in this lab is a \textbf{hollow cathode lamp}, which has a metallic filament heated by electrical current in an inert atmosphere.  The metal of interest is used as part of the filament in this lamp, and when heated electrically each lamp produces light of the characteristic wavelength.   The element to be analyzed by atomic absorption must be in atomic form, instead of bound together as a molecule.  The source of energy for free atom production is heat, in this case in the form of an air-acetylene flame.  The air-acetylene mixture produces a flame that is approximately \SI{2000}{\degreeCelsius}, which dissociates most molecules into individual atoms.  The sample is introduced into the flame via a \textbf{nebulizer}, a small tube which aspirates liquid and injects tiny droplets into the gas flow of the flame.  As these atoms pass through the beam of light, any atoms of the chosen element will absorb that specific wavelength of light.  The light is then put through a \textbf{monochromator}, which acts like a prism to select just the wavelength of light of interest. (Hollow cathode lamps produce several different wavelengths of light at once, and the monochromator is used to select just one of the wavelengths of interest.)  Finally, the light which has not been absorbed passes through to a photo-sensitive detector, in this case a \textbf{photomultiplier tube}.  By measuring the electric current produced by the continuous beam of light before the sample is introduced into the flame, a base light level is established for a particular wavelength.  When atomic absorption occurs, this electrical current will decrease, and the electronic circuitry of the AA spectrometer can measure this difference and interpret the "absorbance" of the sample.  The intensity of light absorbed is directly related to the number of atoms in the path of the light, or the concentration in the sample introduced into the flame. The absorbance is related to the light intensity by the relation:
+
+\begin{wrapfigure}{r}{3in}
+ \centering
+ \includegraphics*[width=2.9in]{beersLaw}
+ \caption{The relationship between concentration and absorbance of a sample.}
+ \label{fig:beersLaw}
+\end{wrapfigure}
+ 
+\begin{equation} \label{GrindEQ__2_} 
+A=-\log \left(\frac{I}{I_{0} } \right)=\epsilon bc 
+\end{equation} 
+
+where \textit{I} is the intensity of the light measured in the sample and $I_{0}$ is the base light level, $\epsilon$ is the molar absorbance, b is the path length, and c is the concentration.  By measuring the absorbance of a series of known concentrations, a Beer's Law dependence can be determined for any particular analyte of interest.  Once this relationship is known for an element, the absorbance of any unknown sample can be related to absolute concentration.  (See Figure \ref{fig:beersLaw}).
+
+
+ In this experiment, you will determine the Beer's Law dependence for both iron and potassium.  You will then use these Beer's Law plots to determine the percentage of iron and potassium in an unknown solution, made from the unknown crystals.  This will be an independent measure of the percentage iron and potassium in the crystals, and will expose you to some modern instrumentation of the type that would typically be used to measure metal concentrations in a solution.  
+
+\clearpage 
+
+\section*{Experimental Procedure}
+\addtocounter{section}{1}
+\setcounter{subsection}{0}
+
+ This experiment will be performed in teams.  Each team should begin by checking out \textit{one} 500 mL volumetric flask, \textit{one} 50 mL volumetric flask, \textit{one} 100 mL volumetric flask and \textit{one} 10 mL graduated pipette from the stockroom.  Each of the volumetric flasks should have a stopper.  It is essential that this glassware be kept free of contamination from tap water, soap, etc.  Rinse every piece of glassware you use in this experiment several times with RO water and with the solution you wish to measure in the glassware!
+
+ The concentrations of Fe and K for this experiment are given in terms of the mass of the element in a given mass of solution.  Note that this is the mass of the element, not the mass of the compound that contained the element.  This type of ratio is often expressed as a \%, such that 1 gram of Fe in 100 grams of solution would have a concentration of 1\% (the ratio of 1 g Fe/100 g solution multiplied by 100).  However, since the determination of metals in solution often involves much smaller amounts of the metal, such as 10${}^{-4}$ to 10${}^{-6}$ grams instead of 1 gram, the multiplier for the ratio is typically 10${}^{6}$ (a million) instead of 100.  Thus, for a solution that had 2e-6 grams of iron in 1 gram of solution, multiplication of the ratio by 10${}^{6}$ would give a concentration referred to as 2 ppm (\textbf{parts per million}), meaning that the actual mass ratio of metal:solution was multiplied by 10${}^{6}$.  Because the density of dilute aqueous solutions, such as those typically found in most laboratory work, is essentially 1 g/mL, the ratio of grams metal:grams solution is commonly written as grams metal:mL solution.  For concentrations of ppm, this means that \textbf{a 1 ppm solution equals} \textbf{1 ug metal/1 mL} of solution, or alternatively it can be thought of as \textbf{1 mg metal/1 L} of solution.  Recall 1 ug = \SI{1e-6}{\gram} grams and 1 mL = 1 gram, so the ratio $(\SI{1e-6}{\gram}/\SI{1}{\gram}) \times 10^{6}$ = 1 ppm.  Likewise, 1 mg = \SI{1e-3}{\gram} and 1 L = \SI{1e3}{\gram}, so the ratio $(\SI{1e-3}{\gram}/\SI{1e3}{\gram}) \times 10^{6}$ = 1 ppm.  When making dilutions, the ppm concentration is treated the same as any other concentration unit, such that $C_{1} \times V_{1} = C_{2} \times V_{2}$ where $V_{1}$ is the volume of solution with initial concentration $C_{1}$ used to prepare the total volume $V_{2}$ of diluted solution with a final concentration of $C_{2}$.
+
+ 
+
+\subsection{Determination of Beer's Law Constant}
+
+ \begin{enumerate}
+\item Weigh out about 0.25 g of your own unknown crystals in a \textbf{\underbar{clean, dry}} 100 mL beaker which you have tared.  Record in your lab notebook to the nearest 0.0001g the weight of the crystals.  Add approximately 50 mL of 1M HCl to the beaker.  Set these crystals aside to dissolve for about 15 minutes, when they will be used in the next part of this laboratory.  
+
+ \item Obtain a vial that contains about 0.35 g of Fe(NH${}_{4}$)${}_{2}$(SO${}_{4}$)${}_{2}$6H${}_{2}$O (ferrous ammonium sulfate, fw 392.133 g/mole).  Record to 0.0001 g the exact weight of vial with crystals in your lab notebook.  Pour the crystals into a clean 50 mL beaker and obtain the weight of the empty vial.  Quantitatively transfer the crystals from the beaker to a 50 mL volumetric flask, add 5 mL of 1 M HCl (from the pump dispenser) to the volumetric flask and then dilute to volume with RO water.  Invert at least 10 times to mix well.  This solution is approximately 1000 ppm Fe.  Calculate the exact concentration using the mass of ferrous ammonium sulfate used to prepare the solution.  Pour the solution into a \textbf{\underbar{clean, dry}} beaker that is labeled SOLN 1. 
+
+ \item Obtain a vial that contains about 1.3 g of KNO${}_{3}$ (potassium nitrate, fw 101.102 g/mole).  Record to 0.0001 g the exact weight of vial with crystals in your lab notebook.  Pour the crystals into a clean 50 mL beaker and obtain the weight of the empty vial.  Quantitatively transfer the crystals from the beaker to a 500 mL volumetric flask with some deionized water, but do not yet fill to the mark.  Add to this same volumetric flask, using a 10 mL graduated pipet, exactly 10 mL of SOLN 1.  After adding the 10 mL of SOLN 1, carefully dilute to the mark with RO water.  Invert at least 10 times to mix well.  This solution is approximately 20 ppm Fe and 1000 ppm K.  Calculate the exact concentrations using the mass of KNO${}_{3}$ and the concentration of SOLN 1.  Pour about 100 mL of the solution into a \textbf{\underbar{clean, dry}} 100 mL beaker that is labeled SOLN 2.
+
+ \item Using SOLN 2 that was poured into the beaker (20 ppm Fe and 1000 ppm K mixture), you will now conduct a series of dilutions (see Table \ref{tab:aaStandards}) to make a range of concentrations with which to make a Beer's Law plot for each of these elements.  The precision with which you make these dilutions will significantly affect your measurements{\dots}be careful!   Use the 10 mL graduated pipette to place exactly the listed amount of stock Fe/K (SOLN 2) into a clean (need not be dry) 50 mL volumetric flask.  Add 5 mL of 1M HCl from the pump dispenser to the volumetric flask.  Fill the volumetric flask about 80\% full with RO water, mix well and then carefully add RO water to the mark.  Mix well by inverting at least 12 times and then pour the solution into a properly labeled \textbf{\underbar{clean, dry}} 50 mL beaker.  Rinse the 50 mL volumetric flask before adding the next solution. 
+
+ \item These are the 6 solutions needed to make a Beer's Law plot of concentration versus absorbance for iron and potassium (Table \ref{tab:aaStandards}).  Set these beakers aside and prepare any unknown samples so that they can be analyzed at the same time as the standards.
+
+ \item After checking with your instructor, enter the ppm Fe and ppm K values calculated from your pre-lab spreadsheet exercise into your notebook version of Table \ref{tab:aaStandards}.
+\end{enumerate}
+
+ 
+
+ 
+\begin{table}
+ \caption{Fe and K Standards and Absorbance. \label{tab:aaStandards}}
+\centering\small
+\begin{tabular}{|p{0.5in}|p{0.5in}|p{0.5in}|p{0.5in}|p{0.75in}|p{0.5in}|p{0.5in}|p{0.75in}|}  
+\multicolumn{2}{p{1in}}{~} & \multicolumn{6}{p{3in}}{Actual concentration of Fe and K in SOLN 2: \newline  Fe = \_\_\_\_\_\_\_\_ ppm      K = \_\_\_\_\_\_\_\_\_ ppm} \\ \hline 
+\textbf{mL SOLN 2} & \textbf{Final Volume \newline (in mL)} & \textbf{ppm Fe} & \textbf{\% RSD Fe} & \textbf{Mean \newline  Absorbance Fe} & \textbf{ppm K} & \textbf{\% RSD K} & \textbf{Mean \newline Absorbance K} \\ \hline 
+0 mL & 50.00 &  & \textbf{} & \textbf{} &  &  &  \\ \hline 
+2 mL & 50.00 &  & \textbf{} & \textbf{} &  &  &  \\ \hline 
+4 mL & 50.00 &  & \textbf{} & \textbf{} &  &  &  \\ \hline 
+6 mL & 50.00 &  & \textbf{} & \textbf{} &  &  &  \\ \hline 
+8 mL & 50.00 &  & \textbf{} & \textbf{} &  &  &  \\ \hline 
+10 mL & 50.00 &  & \textbf{} & \textbf{} &  &  &  \\ \hline 
+\end{tabular}
+\end{table} 
+
+\subsection{Preparation of the Unknown Sample}
+
+ \begin{enumerate}
+\item Once the unknown crystals have dissolved (from the previous step 1) transfer the solution quantitatively into a \textbf{\underbar{clean}} 500 mL volumetric flask using RO water (clean the 500 mL volumetric that was used to prepare SOLN 2 since you have more of SOLN 2 in the 100 mL beaker). Do not lose any solution during the transfer, use RO water to rinse the beaker into the volumetric flask.
+
+ \item Fill the remainder of the volumetric flask with RO water. Using a plastic pipette, carefully add RO water to the mark of the 500 mL volumetric flask so as to not exceed the mark.  Mix this solution well by repeatedly inverting the flask at least 10 times.  Fill a \textbf{\underbar{clean, dry}} 50 mL beaker with approximately 50 mL of this unknown solution.  Label this beaker "\textit{unknown K"}.
+
+\item Make a dilution from the 500 mL flask of the above complex crystal solution for the iron analysis.  Use a 10 mL graduated pipette to transfer exactly 5.00 mL of solution into a \textbf{\underbar{clean}} 100 mL volumetric flask.  Add 10 mL of 1M HCl from the pump dispenser to the 100 mL flask.  Fill to the mark with RO water and mix thoroughly.  Pour this solution into a \textbf{\underbar{clean, dry}} 100 mL beaker and label the dilution "\textit{unknown Fe}".  
+
+\item These two solutions will be used as your "unknown" concentrations of iron and potassium.  Proceed to the nearest available AA spectrometer with these solutions and the 6 standard solutions to make absorbance measurements of each solution\textit{.  Use a plastic tray to carry the beakers, and be careful not to spill any solutions during transport around the laboratory! } Find a secure location next to the AA spectrometer to store the beakers of solution.  Do not store anything on top of the spectrometers!
+
+\item Tell your instructor that you are ready to make measurements with the instrument.  The compressed gas regulators will be operated by your instructor.  You should also get a few minutes of introduction from your instructor or TA about the flame AA's used in this laboratory.  They are extremely sensitive instruments that can be damaged by improper use.
+
+\end{enumerate}
+
+\subsection{Using the Shimadzu AA-7800 Spectrometers}
+
+\begin{enumerate}
+
+\item Turn on the AA and autosampler before engaging with the computer.
+\item Click on \colorbox{lightgray}{WizAARD}.
+\item Click on the \colorbox{lightgray}{Measurement AA} icon.
+\item Log-in ID is:  admin (not case sensitive).
+\item Select the template or data file you want to open.
+	\begin{enumerate}
+	\item Template files end in “.taa”.
+	\item Data files end in “.aa”.
+	\end{enumerate}
+\item Select the element you want to measure at the top of the page.
+\item Set up Template. These have already been set up for you, but make sure you are on the correct tab.  There is a separate tab for each element.
+    \begin{enumerate}
+    \item Fill in the following columns:
+		\begin{enumerate}
+		\item Action:  STD or unknown
+		\item Sample ID
+		\item True value
+		\item Position number of STD or unknown
+		\end{enumerate}    
+	\end{enumerate}     
+\item Place the standards and samples in the autosampler.  The instructor will show you how to do this.  You should only need about 10 mL to fill the sample/standard tubes.
+\item Under the Instrument Tab select:  \colorbox{lightgray}{Connect to the instrument}.
+\item A screen will pop-up to take you through a series of check-list point.
+	\begin{enumerate}
+	\item Be sure to select \colorbox{lightgray}{Flame Analysis}.
+	\end{enumerate}
+\item After the first check-point, turn on the acetylene gas and make the support gas (air) is on.
+\item Purge the acetylene gas.
+\item Purge the air.
+\item DO NOT purge N\textsubscript{2}O because we are not using N\textsubscript{2}O.  Click on the \colorbox{lightgray}{Close} tab.
+\item After all the checks are completed click \colorbox{lightgray}{OK}.
+\item Under the \colorbox{lightgray}{Instrument} tab go to \colorbox{lightgray}{lamp position}. The lamp position tells you what slot your lamp is in for the element you want to measure.  This is the lamp position set up.
+\item Under the \colorbox{lightgray}{Parameters} tab, select \colorbox{lightgray}{measurement preparation}.
+\item Select \colorbox{lightgray}{Next} for the instrument to select the wavelength.  The instrument will spend about 3 minutes doing a wavelength check.  After this is completed, you should see a spectrum that should verify the wavelength you are using.
+\item A message will pop up indicating “no gas leak detected.” Close out the \colorbox{lightgray}{parameters tab}.
+\item On the instrument, you will see \colorbox{lightgray}{purge} and \colorbox{lightgray}{ignite} buttons. To ignite the flame, press the both buttons at the same time.  Release the buttons when you see the flame in the burner head slot.
+\item After your standards and samples are loaded up, you may press the GREEN \colorbox{green}{start} button at the bottom of the page.  This will start the measurement process for standards and samples.
+\item After your measurement have been made, press the \colorbox{lightgray}{extinguish} button to shut down the flame.  
+\item Leave the instrument and autosampler on.
+\item Saving your Data
+	\begin{enumerate}
+	\item To save your data as a text file, follow the sequence of steps:
+		\begin{enumerate}
+		\item File $\rightarrow$ Export $\rightarrow$ select element(s) $\rightarrow$
+		\item Save your data in your respective class folder, either Chem 132 or Chem 332	
+		\end{enumerate}
+	\item To save your data as a PDF file, follow the sequence of steps:
+		\begin{enumerate}
+		\item File $\rightarrow$ Print set up $\rightarrow$ Microsoft to PDF
+		\item Save your data in your respective class folder, either Chem 132 or Chem 332	
+		\end{enumerate}
+	\end{enumerate}	 
+\end{enumerate}
+
+\end{document}

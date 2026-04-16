@@ -1,0 +1,281 @@
+\documentclass[../2017_127Master.tex]{subfiles}
+
+\begin{document}
+
+\chapter[\ce{KMnO4} Titration]{Potassium Permanganate \\Spectrophotometric Titration of \\Unknown Crystals}
+
+\section*{Introduction}
+\addtocounter{section}{1}
+
+The percent oxalate, \ce{C2O4^{2-}}, in the unknown crystals will be determined by titrating a solution containing a known mass of the unknown crystals with a solution of 0.010 M \ce{KMnO4} that will first be standardized as part of this experiment.  The mass and percent of \ce{C2O4^{2-}} in the sample can be determined by measuring the volume, V, of \ce{KMnO4} of molarity, M, required to completely oxidize \ce{C2O4^{2-}}.
+
+In this experiment an approximate 0.010 M \ce{KMnO4} solution will be prepared, and the molarity of the solution will be accurately determined by titration against a known amount of sodium oxalate in an acidic solution.  The reaction generates CO${}_{2}$, Mn${}^{2+}$ and H${}_{2}$O as shown in equation \eqref{eq:unbalancedredox}.  Note that equation \eqref{eq:unbalancedredox} is not balanced.  You will need to balance it using your experimental data so that the actual molarity of the \ce{KMnO4} solution can be determined from the titration data. The approximate molarity of the \ce{KMnO4} is sufficient to allow you to determine the coefficients in equation \eqref{eq:unbalancedredox}.
+
+\begin{equation}
+\ce{\_\_\_\_ H+ + \_\_\_\_ MnO4^{2-} + \_\_\_\_  C2O4^{2-} -> \_\_\_\_ CO2 + \_\_\_\_ Mn^{2+} + \_\_\_\_ H2O}\label{eq:unbalancedredox}
+\end{equation}
+ 
+Determining the concentration of a reagent, as you will be doing with the \ce{KMnO4}, is known as standardization.  In this case, we take advantage of the fact that \ce{Na2C2O4} is available as a high purity solid (a primary standard) that can easily be used to prepare solutions for reaction with \ce{KMnO4}.  By knowing the concentration of sodium oxalate, the number of moles of sodium oxalate used in the titration and the volume of \ce{KMnO4} used to reach the equivalence point in the titration, the concentration of \ce{KMnO4} can be accurately determined. 
+
+Unlike in an indicator titration, this titration will take advantage of the intense color of the reactant: permanganate, as well as the fact that all of the products are clear and colorless when dissolved in acidic solution. Thus: so long as there is sufficient oxalate ion present in the solution, the reaction will result in a clear and colorless solution. Any amount of excess permanganate will result in a colored solution. 
+
+\begin{figure}
+\centering 
+ \includegraphics*[width=5in]{image1}
+\caption{Small increments of permanganate solution are added to the reaction vialuntil the solution becomes colored. Additional aliquots of permanganate are added to create a linear set of data that can be used to determine theequivalence point in the titration. }
+\label{fig:microtitcurve}
+\end{figure}
+
+ In an indicator titration, small amounts of titrant are added to the reaction until the reaction just barely becomes colored or changes colors. In those experiments, it is crucial that the exact volume of the equivalence point is measured. When performing a spectrophotometric titration, you can use Beer's Law to determine the exact volume where the equivalence point volume was reached without actually measuring that volume. This is because concentration and absorbance are proportional to each other according to the following equation: 
+ 
+\begin{equation} \label{eq:ktBeers} 
+\text{Absorbance} = \epsilon bC 
+\end{equation} 
+
+where $\epsilon$ is the molar absorbitivity (which varies based on the species being studied), $b$ is the path length (how far the light travels through the vial), and $C$ is the concentration of the absorbing species (in this case, the permanganate). The goal, then, is to calculate the last point during the experiment where the concentration of permanganate was zero. This is the point where all the oxalate has been consumed and any additional permanganate will be excess. 
+
+Once you have standardized your \ce{KMnO4}, it can be used, along with the balanced form of equation \eqref{eq:ktBeers}, to determine the number of moles of \ce{C2O4^{2-}} in a sample of your unknown crystals.  This is calculated from the volume of standard \ce{KMnO4} required to react with the \ce{C2O4^{2-}} in the sample.  The mass and percent of \ce{C2O4^{2-}} in a weighed quantity of the unknown crystals are calculated using these results. The objective of this experiment is to standardize a \ce{KMnO4} solution and use it to determine the percent \ce{C2O4^{2-}} in the unknown crystals.  
+ 
+\subsection{Microscale Chemistry}
+
+As noted in the \nameref{kt:safety} section, \ce{KMnO4} is highly corrosive, and the reaction must take place under very acidic conditions. As such, this experiment is an excellent choice to perform in microscale. Microscale experiments use small amounts of chemicals to perform analyses. For instance, we will be using a Lil'pet Micropipette to dispense aliquots of \SI{10}{\micro\liter} each, rather than using a 50 mL buret and performing a titration as you have done in prior labs. 
+
+A single drop of water from a regular disposable pipet is usually around $1/20 {}^{\text{th}}$ of a milliliter, or \SI{0.05}{\milli\liter}. When performing a standard titration using a \SI{50}{\milli\liter} buret, an error of this magnitude is fairly negligably small:
+
+\begin{equation}
+\text{\% error} = \frac{\SI{0.05}{\milli\liter}}{\SI{50.00}{\milli\liter}} \times 100\% = 0.1\%.
+\end{equation}
+
+However, when we use a micropipette that delivers \SI{10.0}{\micro\liter} per aliquot, a total titration may only end up amounting to around \SI{500}{\micro\liter} = \SI{0.500}{\milli\liter}. If a drop is added incorrectly, the error can be quite dramatic:
+
+\begin{equation}
+\text{\% error} = \frac{\SI{0.05}{\milli\liter}}{\SI{0.500}{\milli\liter}} \times 100\% = 10.0\%.
+\end{equation}
+
+Thus, missing a single drop during the entire course of this experiment could result in over a 10\% error in your results. To ensure that the micropipette is used properly, in the first week, we will practice its use. 
+
+\subsection{Purpose of this Experiment}
+\textit{Students are expected to be able to write a purpose for this experiment after reading and preparing their lab.}
+
+\subsection{Learning Objectives}
+\begin{itemize}
+\item Students will be able to properly quantitatively clean/rinse glassware that has been used with permanganate solution.
+\item Students will be able to properly use a micropipet. 
+\item Students will learn how to use the MicroLab spectrophotometer and understand the basic set-up of the instrument and how it takes data. 
+\item Students will be able to recognize a Beer's Law-like correlation between concentration, intensity of color, and absorbance.
+\item Students will be able to export data and re-import it into MicroLab in order to extract a titration endpoint by geometric analysis.
+\item Students will use uncertainty to dictate significant figures in reporting answers. 
+\end{itemize}
+
+\subsection{Apparatus}
+Analytical and mg electronic top-loader balances, microspatula, 
+250~mL volumetric flask, 10~\si{\micro\liter} micropipette, small stir bar, MicroLab unit
+
+\subsection{Chemicals}
+RO water, Student prepared unknown crystals, approximately 0.010~M \ce{KMnO4}, a standard \ce{Na2C2O4} solution, 3~M HCl, 3 M H${}_{2}$SO${}_{4}$.
+
+
+\fbox{%
+	\parbox{\linewidth}{%
+\vspace{-0.5em}
+\subsection{Safety Precautions}\label{kt:safety}
+
+Safety goggles must be worn in the lab at all times.  
+
+\begin{enumerate}
+
+\item \ce{KMnO4} stains the skin a brown color. If you have contact with the solid or solution, wash affected area immediately with soap and water.  Brown stains on the skin will wear off within a few days.
+
+ \item Treat all of the acid solutions with respect; they are strong acids.  Sponge up spills immediately using large quantities of water.  If the acid spills on skin or clothing bathe affected areas immediately with large amounts of water.  If necessary, neutralize the acid with NaHCO${}_{3}$ and wash until all biting sensation ceases.  Serious acid burns can result if you ignore or simply endure the 
+biting of the acid.  
+
+ \item All waste solutions from this experiment may be poured down the drain.  Note safety concern 2 above. 
+
+\end{enumerate}
+	}%
+}
+
+
+\section*{Procedural Notes}
+\addtocounter{section}{1}
+\setcounter{subsection}{0}
+
+\begin{enumerate}[label=\textbf{Note \arabic*}]
+
+\item Being able to use a micropipette with precision is \textit{crucial} to success in this lab. Being off by a fraction of a drop out of 50 mL is a tiny error. However, being off by that same fraction of a drop when you are dispensing only $1/10$ of a drop in total means you could have over 100\% error! Take care in the first stage of this lab to focus on having reproducible and precise use of the micropipette. \label{kt:note0}
+
+
+\item \ce{KMnO4} readily reacts with organic (carbon containing) materials including dust, small fibers of paper, or cloth. Since it is difficult to rinse glass completely free of organic soap and detergents, the \ce{KMnO4} solution will be contaminated by these substances if it comes in contact with glassware that has been cleaned by soaps or detergents.  Therefore, avoid using these materials to clean any glassware that comes into contact with \ce{KMnO4}. Rinse glassware that has been exposed to detergents with a small amount of 3 M HCl followed by at least three tap-water rinses before allowing \ce{KMnO4} to contact it.  The chloride ion must be completely rinsed from the glassware before it is used with \ce{KMnO4} solution because any remaining Cl${}^{-}$ will react with the permanganate to form Cl${}_{2}$ and MnO${}_{2}$.\label{kt:note1}
+
+ \item Brown stains on any glassware are likely to be MnO${}_{2}$ left over from previous storage of \ce{KMnO4}.  Since MnO${}_{2}$ catalyzes the decomposition of \ce{KMnO4}, it is necessary to remove MnO${}_{2}$ stains to prevent decomposition of \ce{KMnO4} during storage.  3 M HCl will typically dissolve the MnO${}_{2}$.\label{kt:note2}
+
+ \item Exposure to light increases the rate of decomposition of \ce{KMnO4} solutions.\label{kt:note3}
+
+ \item The \ce{KMnO4} acts as its own indicator here.  As long as there is unreacted \ce{C2O4^{2-}} present in solution the MnO${}_{4}{}^{-}$ will be decolorized by the reaction. However, when the last \ce{C2O4^{2-}} has reacted, the MnO${}_{4}{}^{-}$ will impart its color to the solution.  This coloration will eventually fade because the MnO${}_{4}$${}^{-}$${}_{ }$reacts slowly with trace reducing agents in the water to form colorless reduction products.\label{kt:note4}
+
+ \item At the point where the solution becomes colored, you should look at various wavelengths on the MicroLab to determine which will be most useful to observing the progress of the accumulation of the purple permanganate. You will take additional data points in order to get the linear curve which will allow for extrapolating backward to the equivalence point. \label{kt:note5}
+
+ \item It is important not to waste nor contaminate the standardized \ce{KMnO4}.  At the end of your work each day, discard the \ce{KMnO4} remaining in any beakers.  Do not return it to your stock solution because it may introduce contamination. \label{kt:note6}
+
+ \item A quick method of finding precision of your work is to calculate the relative standard deviation for the \si{\micro\liter} of \ce{KMnO4} titrated. The precision as relative standard deviation should not exceed 10 ppt.  See \nameref{AppLabTechnique}, section \ref{relStDev} (page \pageref{relStDev}) for more information.\label{kt:note7}
+
+ \item Micropipettes should always be placed with the tip facing down. They should never be laid on the side. When using a micropipette, push down to the first stop, and then release to take up any liquid. To expel the liquid, push down past the first stop, and make sure all liquid is expelled.\label{kt:note8}
+
+\end{enumerate}
+
+ 
+\section*{Experimental Procedure}
+\addtocounter{section}{1}
+\setcounter{subsection}{0}
+
+\subsection{Practice using a Micropipette}
+
+The use of the Lil'pet Micropipette requires additional practice to reduce any errors (\ref{kt:note0}). In \nameref{AppLabTechnique}, additional instructions on how to properly use a micropipette are given in section \ref{upipetuse} on page \pageref{upipetuse}. In the first week of this experiment, before any titrations are performed, your instructor will have you perform one of the following two calibration/training exercises to ensure you are using the micropipette properly. 
+
+\subsubsection{Micropipette Training using an Analytical Balance}
+
+The calibration of a micropipette can be tested by using the fact that the density of distilled water is \SI{1.0}{\gram\per\milli\liter}. 
+
+\begin{figure}[H]
+\centering 
+ \includegraphics*[width=4.08in]{weighboatDots}
+\caption{Keep the drops separate around the weigh boat when dispensing them, so that counting the number of drops dispensed is easier. }
+\label{fig:weighboatDrops}
+\end{figure}
+
+
+\begin{enumerate}
+\item Read through the instructions on page \pageref{upipetuse} in \nameref{AppLabTechnique} first, while looking at the Micropipette in lab, and practicing dispensing solution into waste. 
+
+\item \textit{Using the same analytical balance for all measurements,} tare the weight of a weigh boat. 
+
+\item Remove the weigh boat from the balance, and dispense \textbf{six drops} around the outer-edge of the weigh boat (see the outer drops in Figure \ref{fig:weighboatDrops}). 
+
+\item Place the weigh boat back onto the \textit{same} balance that is already tared, and measure the mass. The mass should read:
+
+\begin{equation}
+6 \times \SI{0.010}{\milli\liter} \times \SI{1.0}{\gram\per\milli\liter} = \SI{0.060}{\gram}
+\end{equation}
+
+\item Retrieve the weigh boat carefully so as not to disturb the drops, and add another four drops. The balance should read \SI{0.100}{\gram} if the use of the micropipette is careful and consistent. 
+
+\item Try the same experiment over again trying to get the balance to read the proper value in order to gain precision with the micropipette. Getting the correct answer ensures that both the calibration and the precision of use are suitable.
+
+\end{enumerate}
+
+\subsubsection{Micropipette Training using the MicroLab Spectrophotometer}
+
+Another method of determining the precision (but not the calibration/accuracy) of the use of a micropipette is colorimetrically. Ideally, if the exact same amount of colored solution is added to a MicroLab vial, then the color should increase in intensity in a straight line fashion, according to Equation \eqref{eq:ktBeers}. 
+
+\begin{enumerate}
+\item This method uses a more simplified Beers Law plot than the one described later in this lab. Read through Section \ref{uLab:beersLaw} in \nameref{AppLabTechnique} on page \pageref{uLab:beersLaw} for instructions on setting up this experiment. 
+
+\item When selecting concentrations for a Beers Law experiment, just enter the concentrations as whole numbers: 1, 2, 3, etc. 
+
+\item Obtain a small amount of colored solution (you can use \ce{KMnO4}, or food coloring). 
+
+\item After taking a blank, add a single aliquot of solution into the MicroLab vial while it is stirring. Allow it to stir long enough to have the stir-bar reverse directions 3 times. \textit{Then} take a reading. 
+
+\item Continue this for another 5 to 7 points, and fit a line to the data (continuing to use the instructions in Section \ref{uLab:beersLaw} in \nameref{AppLabTechnique}). 
+
+\item Because this should be a highly precise volume dispensing micropipette, the Beers Law curve should fit the data with well over $R^{2} > 0.99$. Repeat this experiment (either with fresh clear vial, or using the same vial and adding more colored solution) until confident in the use of a micropipette. 
+\end{enumerate}
+
+\subsection{Standardization of \ce{KMnO4}}\label{standardKMnO4}
+
+\begin{enumerate}
+
+\item In a 50~mL beaker, obtain about 5~mL of \ce{KMnO4} from the stock source. Note that any glassware used for transferring \ce{KMnO4} must be \textbf{extremely clean}.  And, because you are carefully standardizing the concentration, glassware must also be DRY.  Because \ce{KMnO4} reacts strongly with organic substances, minimize your use of soap or detergent. Rinse glassware thoroughly with 3M~HCl after washing with soap or detergent (\ref{kt:note1}). 
+
+\item  Obtain a large spectrometer vial and ensure it is clean and dry. Add 14~mL of the standardized \ce{Na2C2O4} solution from the pump dispenser directly into the vial. Record the molarity and error.
+
+\item  Open the MicroLab experiment ``Spectrophotometer,'' then select \hlc{Spectrophotometric Titration (X-axis is volume)}. Click \hlc{OK}.
+
+\item  Add a small stir bar (no more than 4~mm in length) to the vial. Add 10 drops of 3M \ce{H2SO4} to the vial. Place the vial in the MicroLab without a lid, and cover the spectrometer with the black plastic film canister. Click \hlc{Read Blank} to take a blank spectrum. 
+
+\item  Begin stirring the contents of the vial by clicking on the \hlc{Stirring} button. Click \hlc{OK}. Check the \hlc{Stirring ON} box, and ensure the Stirring Speed is set to 5~rev/sec. Ensure that \hlc{Reversing ON} is checked. Click \hlc{OK}.
+
+\item Turn on the indicator lights by pressing the \hlc{Lights} box (next to the Stirring box), and click the option \hlc{Use status indicator lights}. Red and green indicator lights should illuminate on the MicroLab box. Click \hlc{Add}. The volume is "0" because no \ce{KMnO4} has been added. Change the units to \si{\micro\liter}. \textbf{Do NOT click anything else until you read the next instruction.}
+
+\item Let the vial stir for a few seconds, letting the stir bar reverse directions at least \textbf{three times}, then cover the vial with the film canister and take an initial reading by clicking \hlc{OK}. The green light will turn off, and the red light will turn on while the MicroLab takes the data. Do not uncover the solution until the green light reappears. 
+
+\item  \textbf{Create a table in your lab notebook with two columns: ``\si{\micro\liter} of \ce{KMnO4}`` and ``Observations.'' Be sure you include the amount of time it takes for your solution to become colorless) in your observations.}
+
+\item  Switch from the \hlc{Transmission} tab to the \hlc{Absorbance} tab. Select a wavelength in the bar graph region to specify which absorbance you will monitor. You can change your selection later as the experiment progresses. In the bottom right corner of the graph, check the \hlc{Autoscale ON/OFF} box to ensure it is set to \hlc{Autoscale ON}.
+
+\item  Using the micropipette, transfer \SI{10}{\micro\liter} of the \ce{KMnO4} solution to the vial. Click \hlc{Add} and set the volume to ``10'' because you have added \SI{10}{\micro\liter}. You can now check the box: \hlc{Use this volume for every addition}. \textbf{Do NOT click anything else} until you again wait for the stir bar to turn around at least three times. Ideally, for your first few aliquots, the solution should return to clear and colorless within a few minutes (\ref{kt:note4}).
+
+\item Continue adding \SI{10}{\micro\liter} aliquots of the \ce{KMnO4} solution to the vial in this manner until you see a faint pink color that persists for at least 3 minutes. At this point, you may want to change the wavelength that you have selected to get the highest absorbance. Take at least 7 more data points after your solution has reached this equivalence point (\ref{kt:note5}).
+
+\item  \textbf{Save your data and write in your notebook where it was saved and the file name.}
+
+\item Within the graph of your absorbance, select \hlc{Export Data}. Export your data as a ``csv'' file (which can be opened in Excel). You should only need to export the absorbance data for the wavelength you chose to monitor. These data can then be opened in a regular MicroLab experiment to be analyzed, but you must first close any Excel files that pop up automatically as a result of saving the file. 
+
+\item To analyze, close the spectrophotometric experiment, and reopen MicroLab, selecting the generic \hlc{MicroLab Experiment}. Once in the blank MicroLab experiment, from the \hlc{File} menu, select \hlc{Import Data} and import the ``csv'' file that was just exported. Your data will be available in the ``Sensor'' region (where pH probes would appear during a titration). Select and drag \hlc{Absorbance} data to the y-axis, and \hlc{Concentration} to the x-axis to reproduce the curve from your colorimetric titration. 
+
+\item To obtain your equivalence point, click \hlc{Select Domain} to select the data points prior to the equivalence point that have roughly constant absorbances near zero. Add a curve fit as you would during a geometric analysis of a titration curve (see \nameref{AppLabTechnique}, section \ref{uLab:bestLine} on page \pageref{uLab:bestLine}). Then, do the same for the points past the equivalence point that slope upward. Your equivalence point is the intersection of these two lines. 
+
+\item  Repeat the procedure with two more samples of \ce{Na2C2O4}, titrated in a similar manner (\ref{kt:note6}).  The goal is to get 3 results that do not exceed a relative standard deviation (RSD) of 10~parts per thousand (\ref{kt:note7}).
+
+\end{enumerate}
+
+\subsection{Preparation of Unknown Crystal Solution}  
+
+\begin{enumerate}
+\item  Place a clean, dry 50~mL beaker on an analytical balance and tare it. Do not transfer materials into containers on the balance pan.  Remove containers from balance while transferring solids. Add 0.12~-~0.13~g hydrated unknown crystals to the tared beaker. \textbf{Indicate both the tare weight (0.0000~g) and the final weight (to the nearest 0.0001~g) in your lab notebook.}  As long as you know the exact amount of material, the amount actually used is not too critical.
+
+\item  The hydrated unknown crystals must now be quantitatively transferred to a 250 mL volumetric flask.  The flask should be clean, but it need not be dry.  The quantitative transfer is accomplished as follows.  Pour about 15 mL of RO water into the 50 mL beaker to begin dissolving the unknown crystals. Carefully transfer the mixture of water and unknown crystals into the flask.  Rinse the 50 mL beaker with 3 more 15 mL portions of water, transferring each to the flask.  Inspect the beaker to make sure that all of the unknown crystals are dissolved and then fill to the mark with RO water.
+
+\item Fill the flask two-thirds full with RO water and swirl until the crystals are fully dissolved. Then, fill to the mark with RO water. Completely mix the solution by inverting the flask seven or more times. 
+\end{enumerate}
+
+
+\subsection{Determination of Percent Oxalate in Unknown Crystals} 
+
+\begin{enumerate}
+
+\item In a 50~mL beaker, obtain about 5~mL of \ce{KMnO4} from the stock source. Note that any glassware used for transferring \ce{KMnO4} must be \textbf{extremely clean}.  And, because you are using carefully standardized solution, the glassware must also be DRY.  Because \ce{KMnO4} reacts strongly with organic substances, minimize your use of soap or detergent. Rinse glassware thoroughly with 3M~HCl after washing with soap or detergent (\ref{kt:note1}). 
+
+\item Open the MicroLab experiment \hlc{Spectrophotometer}, then select \hlc{Spectrophotometric Titration (X-axis is volume)}.
+
+\item  Obtain a large spectrometer vial and ensure it is clean and dry. Add 13~mL of RO water into the vial using a graduated cylinder. 
+
+\item  Add a small stir bar (no more than 4~mm in length) to the vial. Add 10 drops of 3M \ce{H2SO4} to the vial. Place the vial in the MicroLab without a lid, and cover the spectrometer with the black plastic film canister. Click \hlc{Read Blank} to take a blank spectrum. 
+
+\item  Begin stirring the contents of the vial by clicking on the \hlc{Stirring} button. Click \hlc{OK}. Check the \hlc{Stirring ON} box, and ensure the Stirring Speed is set to 5~rev/sec. Ensure that \hlc{Reversing ON} is checked. Click \hlc{OK}.
+
+\item Turn on the indicator lights by pressing the \hlc{Lights} box (next to the Stirring box), and click the option \hlc{Use status indicator lights}. Red and green indicator lights should illuminate on the MicroLab box. 
+
+\item Pour about \SI{10}{\milli\liter} of the green crystal solution you prepared into a \SI{50}{\milli\liter} beaker. 
+
+\item Using a \SI{1.00}{\milli\liter} micropipet (the instructor or TA will have it up front), transfer an aliquot of the crystal solution into the vial. 
+
+\item Click \hlc{Add}. The volume is "0" because no \ce{KMnO4} has been added. Change the units to \si{\micro\liter}. \textbf{Do NOT click anything else until you read the next instruction.}
+
+\item Let the vial stir for a few seconds, letting the stir bar reverse directions at least \textbf{three times}, then cover the vial with the film canister and take an initial reading by clicking \hlc{OK}. The green light will turn off, and the red light will turn on while the MicroLab takes the data. Do not uncover the solution until the green light reappears. 
+
+\item  Create a table in your lab notebook with two columns: ``\si{\micro\liter} of \ce{KMnO4}`` and ``Observations.'' Be sure you include the amount of time it takes for your solution to become colorless) in your observations.
+
+\item  Switch from the \hlc{Transmission} tab to the \hlc{Absorbance} tab. Select a wavelength in the bar graph region to specify which absorbance you will monitor. You can change your selection later as the experiment progresses. In the bottom right corner of the graph, check the \hlc{Autoscale ON/OFF} box to ensure it is set to \hlc{Autoscale ON}.
+
+\item  Using the micropipette, transfer \SI{10}{\micro\liter} of the \ce{KMnO4} solution to the vial. Click \hlc{Add} and set the volume to ``10'' because you have added \SI{10}{\micro\liter}. You can now check the box: \hlc{Use this volume for every addition}. \textbf{Do NOT click anything else} until you again wait for the stir bar to turn around at least three times. Ideally, for your first few aliquots, the solution should return to clear and colorless within a few minutes (\ref{kt:note4}).
+
+\item Continue adding \SI{10}{\micro\liter} aliquots of the \ce{KMnO4} solution to the vial in this manner until you see a faint pink color that persists for at least 3 minutes. At this point, you may want to change the wavelength that you have selected to get the highest absorbance. Take at least 7 more data points after your solution has reached this equivalence point (\ref{kt:note5}).
+
+\item  \textbf{Save your data and write in your notebook where it was saved and the file name.}
+
+\item Within the graph of your absorbance, select \hlc{Export Data}. Export your data as a ``csv'' file (which can be opened in Excel). You should only need to export the absorbance data for the wavelength you chose to monitor. These data can then be opened in a regular MicroLab experiment to be analyzed, but you must first close any Excel files that pop up automatically as a result of saving the file. 
+
+\item To analyze, close the spectrophotometric experiment, and reopen MicroLab, selecting the generic \hlc{MicroLab Experiment}. Once in the blank MicroLab experiment, from the \hlc{File} menu, select \hlc{Import Data} and import the ``csv'' file that was just exported. Your data will be available in the ``Sensor'' region (where pH probes would appear during a titration). Select and drag \hlc{Absorbance} data to the y-axis, and \hlc{Concentration} to the x-axis to reproduce the curve from your colorimetric titration. 
+
+\item To obtain your equivalence point, click \hlc{Select Domain} to select the data points that have roughly constant absorbances near zero. Add a curve fit as you would during a geometric analysis of a titration curve (see \nameref{AppLabTechnique}, section \ref{uLab:bestLine} on page \pageref{uLab:bestLine}). Then, do the same for the points past the equivalence point that slope upward. Your equivalence point is the intersection of these two lines. 
+
+\item  Repeat the procedure with two more samples of unknown crystals, weighed and titrated in a similar manner.  The goal is to get 3 results that do not exceed a relative standard deviation of 15~parts per thousand.  See \ref{kt:note7} on page \pageref{kt:note7} for example, but use grams unknown crystal instead of \ce{Na2C2O4}.
+
+\item  Do not let \ce{KMnO4} stand in any glassware for long periods of time.  As soon as you are finished for the day, thoroughly rinse any glassware that contained \ce{KMnO4} with water until all traces of \ce{KMnO4} are removed.  Rinse them with about 10~mL of 3~M HCl, followed by a thorough rinse with water.
+
+\item  Calculate the percent oxalate in the unknown crystals.
+\end{enumerate}
+
+\end{document}
+

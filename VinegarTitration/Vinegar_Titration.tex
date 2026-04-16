@@ -1,0 +1,207 @@
+\documentclass[../2017_127Master.tex]{subfiles}
+
+\begin{document}
+
+\chapter[Vinegar Titration]{Titrimetric determination of the\\ concentration of a vinegar solution}
+
+\section*{Introduction}
+\addtocounter{section}{1}
+
+Acetic acid is a very common laboratory and household acid. At home, you may call it ``vinegar'' although that is the standard name for about a 3-9\% by volume solution of acetic acid. In lab, you have seen it referred to as HOAc. The ``OAc'' stands for the anion ``acetate'' and the additional H shows it is in its protonated, or acid, form. Acetic acid is an unusual acid because it is actually liquid in its pure form (HCl is a gas, citric acid is a solid). In its anhydrous form it freezes a few degrees below room temperature so has a tendency to form acetic acid crystals floating in solution when a room is too cold. This gave rise to the common name for pure anhydrous acetic acid: \textit{glacial acetic acid}. It is about 17.4 molar. When reacted with a strong base, NaOH for instance, acetic acid participates in the following reaction:
+
+\begin{subequations}
+\begin{align}
+\ce{HC2H3O2(aq) + OH-(aq) &-> C2H3O2-(aq) + H2O(l)} \label{eq:HOAcdiss}
+\intertext{This can also be described as: }
+\ce{HOAc(aq) + OH-(aq) &-> OAc-(aq) + H2O(l)}\label{eq:HOAcdisstrunc}
+\end{align}
+\end{subequations}
+
+Which partially reveals why the shorthand \ce{HOAc} is commonly used for acetic acid. You will notice that acetic acid is a weak acid and actually does exist in solution as a dissolved \ce{HOAc(aq)} species. For a strong acid mixed with a strong base, the pH of an equimolar (same number of moles of acid as base) will result in a solution with a pH the same as pure water: pH = 7. Since this is a weak acid solution, the pH of an equimolar solution will end up being slightly basic (pH $>$ 7). 
+
+
+Sodium hydroxide (\ce{NaOH}) at room temperature and one atmosphere pressure exists as colorless crystals which are very soluble in water.  Chemical and X-ray diffraction evidence supports the idea that crystalline NaOH is ionic consisting of equal numbers of \ce{Na+} and \ce{OH-} ions packed in the crystal lattice.  
+
+
+An aqueous solution of NaOH has basic properties.  The dissolving of solid NaOH in water can be described in terms of the breakdown of the crystal lattice accompanied by the dispersal of \ce{Na+(aq)} and \ce{OH-(aq)} ions in the aqueous medium, a process referred to as dissociation, and represented by equation \eqref{eq:HOAcdiss}.
+
+\begin{equation}
+\ce{NaOH(s) -> Na+(aq) + OH-(aq)} \label{eq:naoh}
+\end{equation}
+
+In dilute solutions of NaOH, \ce{Na+(aq)} and \ce{OH-(aq)} ions exist as essentially independent species.  The complete dissociation of NaOH in dilute aqueous solution is the reason it is classified as a strong base.
+
+Aqueous acidic and basic solutions react chemically to ``neutralize'' each other.  The reaction between strong acid and strong base in aqueous medium can be represented by equation \eqref{eq:autoionh2o}, a net ionic equation which omits the anion of the acid and the cation of the base because their participation in the reaction is negligible.
+
+\begin{equation}
+\ce{H3O+(aq) + OH-(aq) -> 2 H2O(l)} \label{eq:autoionh2o}
+\end{equation}
+
+ The equilibrium lies very far to the right in this system.  Equation \ref{eq:autoionh2o} indicates that there must be a 1:1 mole ratio, or an \textbf{equimolar} ratio, of \ce{H3O+(aq)} to \ce{OH-(aq)} for complete neutralization.  The algebraic expression for complete neutralization is:
+
+\begin{equation}
+\text{moles \ce{HOAc}} = \text{moles \ce{NaOH}} \label{eq:eqmol}
+\end{equation}
+
+When this condition of neutralization occurs in a titration it is referred to as the equivalence point in the titration.
+
+When it is necessary to measure the moles of a chemical species in solution, such as the NaOH or HOAc in equation \eqref{eq:eqmol}, one must know both the volume of solution and the molarity of the species. For any general species X, the following relationship is always true \eqref{eq:molMV}
+
+\begin{equation}
+\text{moles X} = V_{X} \text{(liters)} \times M_{X} \text{(moles liter}^{-1}\text{)}\label{eq:molMV}
+\end{equation}
+
+where $V_{X}$ is the volume of solution in which X has a molar concentration of $M_{X}$.  
+
+By writing equation \eqref{eq:molMV} for both HOAc and NaOH and using the expression for neutralization given by equation \eqref{eq:eqmol}, the following condition for complete neutralization is obtained
+
+\begin{equation}
+V_{A} \times M_{A} = V_{B} \times M_{B} \label{eq:MVMV}
+\end{equation}
+
+where $V_{A}$ is the volume of acid (HOAc), $M_{A}$ is the molarity of the acid, $V_{B}$ is the volume of base (NaOH) and $M_{B}$ is the molarity of the base. Knowledge of any three variables in equation 6 easily allows determination of the fourth.  
+
+In this laboratory exercise you will determine the molarity $M_{A}$ of a HOAc solution, using a titrimetric method.  Experimentally this requires a knowledge of $V_{A}$, $V_{B}$ and $M_{B}$. The NaOH solution provided in the lab has an accurately known value of $M_{B}$ and is referred to as a standard solution. The actual value of $M_{B}$ will be listed on the polypak dispenser of NaOH.  
+
+The value of $V_{A}$ will be determined by the volume of acid solution that is pipetted into the titration flask. The volume used will depend on specific experimental conditions. For this particular experiment \SI{25.00}{\milli\liter} of acid will be pipetted into the flask.  
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=0.7\textwidth]{image1}
+  \caption{Example Titration Curve}
+  \label{fig:titCurveHOAc}
+\end{figure}
+
+The value of $V_{B}$ will be the volume of NaOH, delivered from a buret that exactly neutralizes the acid that was pipetted into the flask.  The important aspect of the experimental procedure is to identify at which point during the addition of base that neutralization occurs. Notice that for a weak acid reacting with a strong base the ``neutralization'' point is \textit{not} at pH = 7.  There are two titrimetric methods that are commonly used to determine when neutralization occurs. One method employs a chemical compound known as an indicator. Choosing an indicator that changes colors at the correct pH is critical to a successful indicator titration. The indicator phenolphthalein changes color in a pH range of 8.3 to 10, so it is commonly used. It is added to the acid solution before the addition of NaOH begins. As long as the solution is acidic the phenolphthalein remains colorless. When all the acid is neutralized a very small amount of additional NaOH will cause the solution in the titration flask to become basic, and in a basic solution the phenolphthalein turns pink. By accurately measuring the volume of base required to turn the solution pink the value of $V_{B}$ is obtained.  The second method of obtaining $V_{B}$ is to use a special glass electrode that is sensitive to the \ce{H3O+(aq)} concentration in solution to continuously monitor the titration while base is added.  Analysis of the resulting pH vs Volume titration curve (Figure \ref{fig:titCurveHOAc}) yields the volume of base needed to reach the equivalence point. This pH meter procedure is discussed in detail in \nameref{AppLabTechnique} of the lab manual (page \cpageref{uLab:titration}).
+
+In this experiment you will be evaluated on both precision and accuracy. While you will calculate the precision of your results, the accuracy will be reported to you after your instructor compares your experimental concentration with the true value of the HOAc concentration. Review \nameref{AppLabTechnique}, section \ref{accPrec} for discussions of accuracy and precision (pages \pageref{appAccuracy} and \pageref{appPrecision}), the use of pipets and burets (page \pageref{volumeDet}), and a description of potentiometric titrations (page \pageref{uLab:titration}). The objective of this experiment is to titrimetrically standardize an HOAc solution of unknown concentration with a precision of no greater than 5 parts per thousand relative standard deviation from 
+the mean.
+
+\subsection{Purpose of this Experiment}
+Determine the concentration of an unknown sample of acetic acid using manual and potentiometric titration and justify the result. 
+
+\subsection{Learning Objectives}
+\begin{itemize}
+\item Students will be able to set-up a clean titration apparatus. 
+\item Students will be able to safely and precisely carry out a titration using indicator. 
+\item Students will be able to calibrate a pH probe and to set up a MicroLab experiment using keyboard and pH probe. 
+\item Students will gain an introduction to how to use a lab notebook to record not just observations, but also quantities using numbers and units. 
+\item Students will be able to utilize the Hope College Chemistry style template for spreadsheets in Excel to perform titration calculations.
+\item Students will be able to properly label graphs.
+\item Students will use uncertainty to dictate significant figures in reporting answers. 
+\end{itemize}
+
+
+
+\subsection{Apparatus}
+Buret, \SI{25.00}{\milli\liter} transfer pipet, \SI{50}{\milli\liter} beaker, and two \SI{250}{\milli\liter} Erlenmeyer flasks, rubber stopper, short-stem funnel, white sheet of paper for color change background, index card with black tape for meniscus reading, a computer running the MicroLab software connected to the interface box equipped with a combination glass electrode, magnetic stirrer, stirrer bar, \SI{150}{\milli\liter} beaker, rubber pipet bulb. 
+
+\subsection{Chemicals}
+
+\SI{150}{\milli\liter} of unknown concentration HOAc, standard NaOH that is about \SI{0.1000}{\Molar}, 3-4 drops of indicator solution per titration, buffer solution for standardizing pH sensors.
+ 
+\fbox{%
+	\parbox{\linewidth}{%
+\vspace{-0.5em}
+\subsection{Safety Precautions}
+
+Safety goggles must be worn in the lab at all times.  Any skin contacted by chemicals should be washed immediately.
+
+ \begin{enumerate}
+\item Never use your mouth to draw liquid into a pipet.  Always use a rubber pipet bulb.
+
+ \item All solutions used in this experiment may be safely discarded down the drain.
+
+ \item The computer and associated interface box are expensive and delicate instruments.  Treat them with care.  If solutions spill on any components, wipe up the spill immediately.
+
+ \item See Section \ref{uLab:titration} (page \pageref{uLab:titration}) for instructions on electrode care.
+\end{enumerate}
+
+	}%
+}
+
+\section*{Procedural Notes}
+\addtocounter{section}{1}
+\setcounter{subsection}{0}
+
+\begin{enumerate}[label=\textbf{Note \arabic*}]
+\item Aqueous solutions of NaOH tend to absorb CO${}_{2}$ from the air, which alters the solution concentrations!  Therefore, standard NaOH solutions should not be allowed to stand open to the atmosphere any longer than necessary.  Withdraw the NaOH solution from the polypak into a \SI{50}{\milli\liter} beaker just before filling the buret. Never withdraw more NaOH than you are going to use immediately.  Never use any leftover NaOH solution. \label{vt:note1}
+
+ \item A common error in titrations made by beginners is to over-titrate until the color is too intense.  The color at the equivalence point should be faint - just intense enough to detect - no more.\label{vt:note2}
+
+ \item \textit{Do not} keep the pH electrode out of solution for more than 60 seconds.  Keep a spare beaker of RO water nearby to keep the electrode 
+wet when not in use.\label{vt:note3}
+\end{enumerate}
+
+\section*{Experimental Procedure} 
+\addtocounter{section}{1}
+\setcounter{subsection}{0}
+
+%BK removed entire indicator titration section for Fall 2020.
+\subsection{Standardization of Unknown HOAc Solution, Indicator Equivalence Point}
+\begin{enumerate}
+\item Prepare Table \ref{tab:titData} \textit{in your laboratory notebook} in which to record your buret readings (be sure to note the NaOH concentration as well):
+\end{enumerate}
+
+\begin{table}[H]
+\caption{Titration Buret Readings}
+\label{tab:titData}
+\begin{tabular}{b{0.6in}b{0.5in}b{0.5in}b{0.5in}b{0.5in}b{0.5in}b{1.4in}} 
+Trial No. & Vol HOAc\newline Pipetted &  Conc.\newline NaOH & Initial \newline Buret \newline Reading & Final \newline Buret \newline Reading & Net vol \newline NaOH & Observations \\  
+1 & \_\_\_\_\_\_\_ & \_\_\_\_\_\_\_\_ & \_\_\_\_\_\_\_\_ & \_\_\_\_\_\_\_\_ & \_\_\_\_\_\_\_ & \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \\ 
+2 & \_\_\_\_\_\_\_ & \_\_\_\_\_\_\_\_ & \_\_\_\_\_\_\_\_ & \_\_\_\_\_\_\_\_ & \_\_\_\_\_\_\_ & \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \\  
+3 & \_\_\_\_\_\_\_ & \_\_\_\_\_\_\_\_ & \_\_\_\_\_\_\_\_ & \_\_\_\_\_\_\_\_ & \_\_\_\_\_\_\_ & \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \\ 
+(more{\dots}) & \_\_\_\_\_\_\_ & \_\_\_\_\_\_\_\_ & \_\_\_\_\_\_\_\_ & \_\_\_\_\_\_\_\_ & \_\_\_\_\_\_\_ & \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \\ 
+  &  &  &  &  &  &  \\ 
+\end{tabular}
+\end{table}
+
+\begin{enumerate}[resume]
+\item  Clean and rinse a buret and 25 mL transfer pipet (see \nameref{AppLabTechnique}, section \ref{volumeDet} on pages \pageref{buretUse} and \pageref{appPipet}, respectively).  This equipment must be obtained from the shared buret cabinets and the stockroom.
+
+\item  Give your TA a clean, \textbf{dry}, stoppered 250 mL Erlenmeyer flask labeled with your name.  Your TA will return $\sim$150 mL of HOAc solution of ``unknown'' concentration for the indicator titration.  Record your unknown letter.  Save this acid to use for all titrations with indicator and for the titration in part 2.  \textit{Always save unknowns until the results have been approved}.
+
+\item  Pour 15-20 mL of unknown acid into a clean, dry 50 mL beaker.  Following the procedure outlined in \ref{AppLabTechnique} section \ref{appPipet} (page \pageref{appPipet}), rinse the 25 mL transfer pipet three times with a few mL of the acid discarding the rinse down the sink each time.  After the rinsing is complete discard the HOAc remaining in the beaker.
+
+\item  Pour about 30 mL of the unknown HOAc into the beaker and pipet 25.00 mL of the acid into a clean, not necessarily dry, 250 mL Erlenmeyer flask.  Add 3-4 drops of phenolphthalein, the acid-base indicator.
+
+\item  Obtain 10-15 mL of the standard NaOH in a 50 mL beaker (see \ref{vt:note1}).  Following the procedure outlined in \nameref{AppLabTechnique} (page \pageref{buretUse}), rinse the clean buret three times with approximately 3-mL portions of the NaOH solution.  Drain the rinse into the sink through the stopcock.
+
+\item  Obtain more standard NaOH in the 50 mL beaker and almost fill the buret.  Expel all air bubbles in the stopcock and buret tip, allowing the liquid level to move just below the 0.00 mark.  Record the initial buret reading in your laboratory notebook. Do \textit{not} set the initial buret reading to 0.00 mL.  This will bias your results.  Adjustment of the meniscus to 0.00 is time consuming and difficult.
+
+\item  Then, as explained in \nameref{AppLabTechnique} (page \pageref{sigFigs}), titrate against a white background to the permanent (10-15 seconds) indicator color change of light pink (\ref{vt:note2}).  Remember that \textit{all} buret readings must be recorded to the nearest 0.01 mL.  Use the meniscus enhancer when reading the buret.  \textit{All} buret readings must be recorded in your notebook.
+
+\item  The variability of the NaOH volumes can be used to determine the uncertainty in the reported equivalence point.  If there were no uncertainty in the overall titration process, the volume of NaOH to reach the equivalence point would be exactly the same  in each case.  However, factors such as reproducible use of the 25.00 mL pipet (about 0.03 mL), accuracy in reading the buret (about 0.05~mL), and the perception of color at the end point (about 0.05 mL added titrant), all contribute to variability in  the process.  The different values of NaOH at the equivalence point do not indicate where the uncertainty exists; they simply indicate the overall uncertainty in the process.  For this experiment, the combined uncertainties lead to a relative standard  deviation of 2.5~ppt.  After three trials, you should calculate the variability in your trial results using one of the two methods described below. Your instructor  will inform you as to which method you should use. 
+
+\item  \textbf{Range:} Calculate the variability using the range. A simple way to estimate the uncertainty is described in Section \ref{accPrec} of \nameref{AppLabTechnique} (page \pageref{accPrec}):
+
+\[
+Range\ \left(in\ ppt\right)=\left(\frac{{\it large}}{small} -1\right)\times 1000ppt
+\] 
+
+The range value should be reported with two significant figures. If necessary, conduct additional trials until the range of the most similar three trials have a range of less than 5 ppt. 
+
+\item  \textbf{Relative Standard Deviation (RSD):} Calculate the variability using the RSD (see Section \ref{relStDev} of\nameref{AppLabTechnique} (page \pageref{relStDev}). The easiest way to calculate this is to enter your data into Excel (have Excel do the subtraction to get the net mL). Use the \textit{AVERAGE} and \textit{STDEV} functions on the net mL values, divide the \textit{STDEV} cell by the \textit{AVERAGE} cell and multiply by 1000 to obtain the RSD in ppt units. The RSD value should be reported with two significant figures. If necessary, conduct additional trials until the RSD of the most similar three trials is less than 5 ppt. 
+\end{enumerate}
+
+\subsection{Standardization of Unknown HOAc Solution, pH Sensor Method}  
+
+\begin{enumerate}
+\item  Clean and rinse a buret and 25 mL transfer pipet (see page \pageref{buretUse}). This equipment can be obtained from the shared buret cabinets and the stockroom.
+
+%BK removed this version of step pertaining to unknown. Replaced with the following one that is normally part of the indicator titration. Fall 2020.
+\item  You should have saved the acid obtained from the TA in part 1. Use this acid for the pH meter titration, as well.  \textit{Always save unknowns until the results have been approved}.
+%\item  Give your TA a clean, \textbf{dry}, stoppered 250 mL Erlenmeyer flask labeled with your name.  Your TA will return $\sim$150 mL of HOAc solution of ``unknown'' concentration for the indicator titration.  Record your unknown letter. \textit{Always save unknowns until the results have been approved}.
+
+\item  Pour 15-20 mL of unknown acid into a clean, dry 50 mL beaker.  Following the procedure outlined in \nameref{AppLabTechnique} section \ref{quantTransfer} (page \pageref{quantTransfer}), rinse the 25 mL transfer pipet three times with a few mL of the acid discarding the rinse down the sink each time.  After the rinsing is complete discard the HOAc remaining in the beaker.
+
+\item  Calibrate the pH electrode with buffer solution, following the procedure in section \ref{uLab:titration} of \nameref{AppLabTechnique} on page \pageref{uLab:titration}.  Continue with the procedure in \nameref{AppLabTechnique}, section \ref{uLab:titration} (page \pageref{uLab:titration}) to set up the apparatus (see Figure \ref{fig:uLabTitSetup} on page \pageref{fig:uLabTitSetup}) for a potentiometric pH titration.  The titrant solution used to fill the buret is the standard NaOH.  The solution to be titrated is the HOAc of unknown concentration.  Pipet exactly 25.00 mL of the HOAc solution into the 150 mL beaker and add sufficient water as described in \nameref{AppLabTechnique}, section \ref{performTitration} (page \pageref{performTitration}). 
+
+\item  The specific directions for using the MicroLab interface for collecting the pH and volume data are given in \nameref{AppLabTechnique} on page \pageref{performTitration}.  The data will be collected in both graphical and spreadsheet format for subsequent analysis using both the geometrical and the first derivative methods.
+\end{enumerate}
+
+\subsection{Spreadsheet Calculations}  
+An Excel template will be provided to help organize the data from the indicator titration. You will use the spreadsheet to calculate the average molarity of the HOAc and the standard deviation of your trials---a measure of your precision.   The spreadsheet also helps you to estimate the uncertainty associated with your result.
+
+\end{document}
+

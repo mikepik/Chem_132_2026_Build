@@ -1,0 +1,217 @@
+\documentclass[../2017_127Master.tex]{subfiles}
+
+\begin{document}
+%%% Assign a few shortcuts for this lab %%%%
+\def\ceCV{\ce{C25H30N3^+}}
+%%%
+
+\chapter[Crystal Violet]{Reaction of Crystal Violet with\\ Hydroxide Ion: A Kinetic Study}
+
+\section*{Introduction}
+\addtocounter{section}{1}
+
+Crystal violet (CV) is an organic dye that undergoes a change in its electronic structure at various acidity levels. The color of crystal violet is due to the extensive system of alternating single and double bonds which extends over all three benzene rings and the central carbon atom.  This alternating single and double bond structure is termed conjugation and molecules which have extensive conjugation are typically highly colored.  Changes in pH affect the amount of conjugation in CV, changing its color.  At very low pH ($< 1$) it absorbs blue light and appears orange to the eye.  At moderate pH it absorbs green to yellow-green light and appears violet.  In strongly basic solutions (high pH) the central carbon atom reacts with \ce{OH-} significantly reducing the amount of conjugation.  This product absorbs ultraviolet radiation (but does not absorb visible radiation) causing the solution to become colorless.  This reaction can be represented by equation \eqref{eq:GrindEQ__1_} where CV is the abbreviation for \ceCV, the purple crystal violet molecule, and P is the colorless product. The structural change for this reaction is shown in \ref{fig:cv_reaction}.
+
+\begin{equation}
+\ce{CV + OH- -> P}  \label{eq:GrindEQ__1_}
+\end{equation}
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=0.8\textwidth]{CVimage}
+  \caption{Structural Changes in Crystal Violet on Reaction with \ce{OH-} as it proceeds \\through the reaction \ce{CV + OH- -> P}.}
+  \label{fig:cv_reaction}
+\end{figure}
+
+\subsection{Experimental Determination of Reaction Rate}
+
+The rate of the forward reaction \eqref{eq:GrindEQ__1_} may be defined in terms of either the rate of decrease in the concentration of CV or OH${}^{-}$ with time, or by the rate of increase of the concentration of P with time.  Since CV is the only colored species in the reaction mixture it is experimentally most practical to monitor the [CV] as a function of time, which is expressed in the equation:
+
+\begin{equation}
+  \text{Average Rate} = \frac{-\Delta\text{[CV]}}{\Delta t} \label{eq:GrindEQ__2_}
+\end{equation} 
+
+ where $\Delta$[CV] is the change in molar concentration of CV during the time interval $\Delta$t.  The minus sign occurs because $\Delta$[CV] is a negative number, $\Delta$t is positive and we want the rate to be positive.  The rate of reaction at any instant in time can be defined in terms of the derivative:
+
+\begin{equation}
+  \text{Rate} = \frac{-d\text{[CV]}}{dt} \label{eq:GrindEQ__3_}
+\end{equation}
+
+ The rate of the reaction, as given by equation \eqref{eq:GrindEQ__3_}, may depend on a number of factors including temperature, concentration of CV, concentration of \ce{OH-}, catalysts, etc.  The dependence of rate on the concentrations of crystal violet and hydroxide ion is expressed mathematically in terms of the rate law:
+
+\begin{equation}
+\text{Rate} = \frac{-d\text{[CV]}}{dt} = k\text{[CV]}^{m}\text{[\ce{OH-}]}^n \label{eq:GrindEQ__4_}
+\end{equation}
+
+ where \textit{d}[CV]/\textit{dt} is the rate of decrease of crystal violet with time, $k$ is the temperature-dependent specific rate constant for the reaction and $m$ and $n$ are reaction orders for CV and \ce{OH-}, respectively, and $(m + n)$ is the overall order.  The most common orders are -1, 0, $\frac{1}{2}$, 1 and 2, although other values are possible.  The reaction orders indicate the effect (if any) the concentration of these species have on the rate of the reaction and can only be determined through experimental measurements.
+
+{\nobreak
+To determine the values of both m and n (at least) two experiments must be performed.  In each of these the [\ce{OH-}] will be very large compared to [CV].  This means that during the course of each experiment the [\ce{OH-}] will remain essentially constant and equal to the initial [\ce{OH-}].  With this condition the rate equation 4 can be rewritten as:
+
+\begin{equation}
+\text{Rate} = \frac{-d\text{[CV]}}{dt} = k'\text{[CV]}^{m} \label{eq:GrindEQ__5_}
+\end{equation}
+
+where
+
+\begin{equation}
+k' = k\text{[\ce{OH-}]}^{n} \label{eq:GrindEQ__6_}
+\end{equation}
+}
+
+$k'$ is called the ``pseudo'' rate constant because the observed rate is determined by the [\ce{OH-}] used in the experiment and the specific rate constant $k$.  For pseudo first order conditions $k'$ is determined graphically as described in the following paragraphs.  
+
+\break
+\subsection{Experimental Determination of $m$ and $k'$} 
+
+The integrated (anti-derivative) form of the rate law given in Equation \ref{eq:GrindEQ__5_} depends on the order m of the reaction.  When written in the form of a straight line, $y = mx + b$ the following expressions for the integrated rate law are obtained.
+
+\begin{flalign}
+\text{Zero Order } (m = 0):&&\text{[CV]}_{t} = -k't + \text{[CV]}_{0} \label{eq:GrindEQ__7_}&&\phantom{\text{(P)}}
+\end{flalign}
+\begin{flalign}
+\text{First Order } (m = 1):&&\ln\text{[CV]}_{t} = -k't + \ln\text{[CV]}_{0} \label{eq:GrindEQ__8_}&&\phantom{\text{(P)}}
+\end{flalign}
+\begin{flalign}
+\text{Second Order } (m = 2):&&\frac{1}{\text{[CV]}_{t}} = k't + \frac{1}{\text{[CV]}_{0}} \label{eq:GrindEQ__9_}&&\phantom{\text{(P)}}
+\end{flalign}
+
+where [CV]${}_{0}$ is the concentration of crystal violet at time zero before any reaction occurs [CV]${}_{t}$ is the concentration at any time t during the course of the reaction, and $k'$ is the pseudo rate constant in equation \ref{eq:GrindEQ__6_}.  To graphically determine the order of the reaction, the experimental [CV]${}_{t}$ measurements are appropriately plotted as a function of time for each equation \eqref{eq:GrindEQ__7_}, \eqref{eq:GrindEQ__8_}, and \eqref{eq:GrindEQ__9_}.  A linear plot for \eqref{eq:GrindEQ__7_} indicates a zero order reaction $(m=0)$, while linear plots for \eqref{eq:GrindEQ__8_} or \eqref{eq:GrindEQ__9_} indicate first $(m=1)$ or second $(m=2)$ order reactions, respectively. All three of these plots will be made to determine the actual value of m.  For the plot that produces an observed linear dependence, the pseudo rate constant $k'$ can then be found from the slope.
+
+\subsection{Experimental Determination of $n$} 
+
+Each of the two kinetic experiments will have different [\ce{OH-}], which in turn will result in a different value of $k'$ as indicated by equation \eqref{eq:GrindEQ__6_}.  If $k'_{1}$ is the slope from the first experiment with [\ce{OH-}]${}_{1}$ and $k'_{2}$ is the slope from the second experiment with [\ce{OH-}]${}_{2}$, the two representations of equation \eqref{eq:GrindEQ__6_} can be combined in the following manner:
+
+\begin{equation}
+\frac{k'_{2}}{k'_{1}} = \dfrac{k\text{[\ce{OH-}]}_{2}^{n}}{k\text{[\ce{OH-}]}_{1}^{n}} = \dfrac{\text{slope}_{2}}{\text{slope}_{1}} \label{eq:GrindEQ__10_}
+\end{equation}
+
+Since the experiments are set up such that \ce{[OH^-]_2 = 2 [OH^-]_1}, equation \eqref{eq:GrindEQ__10_} becomes
+
+\begin{equation}
+\dfrac{\text{slope}_{2}}{\text{slope}_{1}} = \dfrac{k\cdot(2\text{[\ce{OH-}]}_{1})^{n}}{k\cdot\text{[\ce{OH-}]}_{1}^{n}} = \left(\dfrac{2\text{[\ce{OH-}]}_{1}}{\text{[\ce{OH-}]}_{1}}\right)^{n} = 2^{n} \label{eq:GrindEQ__11_}
+\end{equation}
+
+{\nobreak
+Taking the natural logarithm of both sides of equation \eqref{eq:GrindEQ__11_} and rearranging allows the determination of $n$:
+
+\begin{equation}
+\ln\left(\dfrac{\text{slope}_{2}}{\text{slope}_{1}}\right) = n \ln 2 \label{eq:GrindEQ__12_}
+\end{equation}
+
+\begin{equation}
+n = \dfrac{1}{\ln 2}\cdot\ln\left(\dfrac{\text{slope}_{2}}{\text{slope}_{1}}\right) \label{eq:GrindEQ__13_}
+\end{equation}
+}
+
+\subsection{Experimental Determination of $k$}  
+
+Once $n$ has been determined, equation \eqref{eq:GrindEQ__6_} can be used to compute $k$ using data from either experiment:
+
+\begin{equation}
+k = \dfrac{k'_{1}}{\text{[\ce{OH-}]}_{1}^{n}} = \dfrac{k'_{2}}{\text{[\ce{OH-}]}_{2}^{n}} \label{eq:GrindEQ__14_}
+\end{equation}
+
+\subsection{Concentration Measurement of Crystal Violet}
+  
+As in any instrumental method, it is necessary to relate the electrical signal generated by the detector to the chemical quantity of interest.  In this case the current generated by the photocell in the colorimeter is related to the concentration of crystal violet in solution through Beer's Law.  Recall that Beer's Law states that absorbance \textit{A} and concentration \textit{c} are directly proportional 
+
+\begin{equation}
+A = \epsilon b c \label{eq:GrindEQ__15_}
+\end{equation}
+
+ where $\epsilon$ is the molar absorptivity and $b$ is the path length of light through the sample.  The molar absorptivity is a measure of the probability of the electron transition taking place as a result of photons of a particular energy (wavelength) interacting with the sample.  Values of $\epsilon$ can range from zero (no light absorbed) to tens of thousands.  Absorbance is defined in terms of the electric current produced in a light sensitive photocell by the relation
+
+\begin{equation}
+A = \log \frac{I}{I_{0}} = \epsilon b c  \label{eq:GrindEQ__16_}
+\end{equation}
+
+ where \textit{I${}_{0}$} is the current of the photocell when water (the blank) is in the sample cell (no light absorbed) and \textit{I} is the current when sample is present in the cell.  In this experiment values of \textit{I${}_{0}$} and \textit{I} will be measured and processed directly by the Microlab software to display the measured absorbance.
+
+ To determine the value of $\epsilon$ the absorbance is measured for crystal violet solutions of known concentration.  If Beer's Law is followed, a plot of absorbance vs concentration will yield a straight line with a slope of \textit{$\epsilon$b} (equation \eqref{eq:GrindEQ__15_}).  Ideally the intercept will be zero, but it is typically a small non-zero value.  The path length \textit{b} is typically 1 cm.  The path length of the vials used in this experiment has not been measured, but as long as it is constant the Beer's law slope can be used to relate absorbance and concentration.  
+
+ It is important to note that the determination of \textit{$\epsilon$b} is a separate experiment from the kinetics experiments. The value of\textit{ $\epsilon$b} is used to evaluate the kinetics data in the following manner.  Throughout a kinetics experiment the absorbance, which represents the concentration of crystal violet, will be measured at different time intervals.  Each \textit{A${}_{t}$} can be used to calculate the corresponding [CV]${}_{t}$ through equation \eqref{eq:GrindEQ__15_} and the experimentally determined \textit{$\epsilon$b}.  The values of [CV]${}_{t}$ are then used to prepare plots of the integrated rate laws as given in equations \eqref{eq:GrindEQ__7_}, \eqref{eq:GrindEQ__8_}, and \eqref{eq:GrindEQ__9_}.
+
+\subsection{Purpose of this Experiment}
+\textit{Students are expected to be able to write a purpose for this experiment after reading and preparing their lab.}
+
+\subsection{Learning Objectives}
+\begin{itemize}
+\item Students will gain a basic understanding of Visible Spectroscopy and use the terms absorbance, transmittance, and intensity within the context of spectroscopy measurements. 
+\item Students will be able to interpret all variables in Beer's Law ($A = \epsilon b c$). 
+\item Students will be able to use Beer's Law to construct a calibration curve for Abs vs. Concentration to within the precision of $R^{2} = 0.99$ using a MicroLab spectrophotometer. This includes choosing an appropriate wavelength.
+\item Students will use TC glassware for the first time and should understand the difference between TC and TD and how to appropriately use both. 
+\item Students will phenomenologically understand Rate Laws and be able to grasp the concept of a flooding experiment.
+\item Students will be able to take kinetics data observing a reaction via visible spectroscopy.
+\end{itemize}
+
+\subsection{Apparatus}  
+125 mL Erlenmeyer flask with rubber stopper, 10 mL graduated pipet, 100 mL volumetric flask, 150 mL beaker, 6-50 mL beakers, 7 MicroLab vials, 	100 mL graduated cylinder, 250 mL beaker, MicroLab interface, stirrer bar.
+
+\subsection{Chemicals}
+Sample of unknown crystals, $8.00 \times 10^{-5}$ M crystal violet stock solution, RO water, HCl (for cleaning glassware). 
+
+\fbox{%
+	\parbox{\linewidth}{%
+\vspace{-0.5em}
+\subsection{Safety Precautions}
+
+Safety goggles must be worn in the lab at all times.  Any skin contacted by chemicals should be washed immediately.
+
+\begin{enumerate}
+\item All solutions used in this experiment may be safely discarded down the drain.
+
+\item The computer and attached interface are expensive and delicate instruments.  If solutions spill on them wipe up the spill immediately.
+
+\end{enumerate}
+	}%
+}
+ 
+\section*{Experimental Procedure}
+\addtocounter{section}{1}
+
+\subsection{Determination of Beer's Law Constant}
+
+\begin{enumerate}
+\item  Obtain about 60 mL of \SI{8.00e-5}{\Molar} crystal violet stock solution in a \textbf{\underbar{clean, dry}} 125 mL Erlenmeyer flask.  Stopper it with a rubber stopper and use the solution from this flask throughout the experiment.  Do not allow the solution to come into contact with the rubber stopper or anything made of plastic.  Take care not to contaminate your crystal violet solution with NaOH or any other foreign substance.  Do not dip a pipet into your flask of crystal violet.  Pour small amounts of your crystal violet solution into a \textbf{\underbar{clean, dry}} 50 mL beaker and pipet the required amounts from the beaker.
+
+\item  Using a 10 mL graduated pipet, introduce exactly 2.00 mL of crystal violet stock solution into a 100 mL volumetric flask.  Note the graduated pipet is read like a buret and delivers the amount that is listed between two marks.  The tip of the pipet is not calibrated - deliver only to the 10 mL mark unless you are using a pipet that is calibrated ``to deliver'' (TD) 10 mL. Carefully add RO water to the mark of the 100 mL volumetric flask and mix well by repeatedly inverting the flask.  Transfer the solution to a \textbf{\underbar{clean, dry}} 150 mL beaker and label the beaker 2 mL.
+
+\item  Rinse the 100 mL volumetric flask with RO water and follow the same procedure as above to add 4 mL of the \SI{8.00e-5}{\Molar} stock crystal violet solution to the flask.  Dilute to the mark, mix well and transfer to a \textbf{\underbar{clean, dry}} 150 mL beaker.  Label this beaker 4 mL.  
+
+\item  Repeat the procedure from step 3 using 6, 8 and 10 mL additions of the stock crystal violet solution.  Label the beakers accordingly.  
+
+\item  Pour the 5 solutions into 5 separate vials to use in the MicroLab colorimeter.  Be sure to rinse each vial a few times with a small amount of solution first. Label the vials 2, 4, 6, 8, and 10.  Hint -- write on the vial, not the caps, because the caps can get switched around.  However, don't write in the middle of the vial; write near the top so your writing doesn't get in the way of the light beams in the spectrometer.  Fill a sixth vial with deionized water, which will serve as the blank.
+
+\item  Follow the procedures in \nameref{AppLabTechnique}: \Cref{uLab:beersLaw}  (\cpageref{uLab:beersLaw}) on use of the MicroLab interface for Beer's Law measurements (using the 0, 2, 4, 6, 8, 10 standards you have prepared).  Be sure to include the full spectral scan of one crystal violet solution to indicate the wavelength that was selected for the analysis.  Choose a wavelength where the data are linear (closely match the line of best fit) and that also gives strong absorbance.  In your notebook indicate the wavelength chosen for analysis and prepare a table that contains the concentration and absorbance of each standard solution.  Review the Beer's Law plot with your instructor before proceeding.  (NOTE that the concentration of each standard, which will have been calculated in the pre-lab spreadsheet exercise, is entered into Microlab during the calibration process).
+\end{enumerate}
+
+\subsection{Kinetics of the Crystal Violet -- \ce{OH-} Reaction}
+
+\begin{enumerate}[a.]\bfseries
+\item Experiment 1
+\begin{enumerate}[1.]\normalfont
+\item  Use the 10 mL graduated pipet to add exactly 10 mL of the \SI{8.00e-5}{\Molar} stock crystal violet solution to a 100 mL graduated cylinder.  Add RO water to bring the total volume in the cylinder to exactly 50 mL.  Pour this solution into a \textbf{\underbar{clean, dry}} 250 mL beaker.
+
+\item  Thoroughly rinse the 10 mL graduated pipet and the 100 mL graduated cylinder with RO water.  Pipet exactly \textbf{5 mL} of 0.100 M NaOH into the 100 mL graduated cylinder and add RO water to bring the volume to exactly 50 mL.
+
+\item  Review the instructions in \nameref{AppLabTechnique}: \Cref{uLab:kinetics} on \cpageref{uLab:kinetics} on using MicroLab for kinetics measurements before proceeding.  Use the deionized water for the blank.  Collection of 90 data points with a 20 second interval will be appropriate for this experiment.  Leave the initial concentration at an arbitrary value of 100, since you have no way of accurately predicting the actual concentration of crystal violet at the time the mixed solution is placed in the colorimeter and the initial data point at time zero is collected.  After the kinetics run is finished, you will process the absorbance data to determine the actual crystal violet concentration. When you are ready to begin the experiment, rapidly pour the solution of NaOH from the graduated cylinder into the 250 mL beaker that contains the crystal violet, mix briefly but well with a glass stirring rod, and as quickly as possible, rinse a colorimeter sample vial with the CV-NaOH solution, fill the vial with the solution, and place it in the colorimeter. Begin collection of absorbance values with the MicroLab program.
+
+\item  If the crystal violet - NaOH solution in the beaker becomes almost clear before the end of 20 minutes or the arbitrary concentration reaches a value of 25, stop the data collection, since useful data is no longer being collected, and save the data file.  
+
+\item  Export the data from MicroLab as a CSV file for subsequent Excel data analysis. (\cpageref{uLab:exportImport})
+\end{enumerate}
+
+\item Experiment 2
+
+\begin{enumerate}[1.]\normalfont
+\item  Thoroughly rinse the 10 mL graduated pipet and the 100 mL graduated cylinder that were used in experiment 1. Rinse all glassware in a few drops of HCl, and then rinse several times with RO water. Repeat all the procedures from experiment 1 with the following alteration in step 2.  Pipet \textbf{10 mL} of 0.100 M NaOH into the graduated cylinder and add RO water to bring the volume to exactly 50 mL.
+\end{enumerate}
+
+\end{enumerate}
+
+\subsection{Data Analysis}
+
+ Complete the kinetic data analysis using Excel as listed in \nameref{AppLabTechnique}: \Cref{uLab:kinExcel} (\cpageref{uLab:kinExcel}).
+
+\end{document} 

@@ -1,0 +1,122 @@
+%% This file is to be "\input" after the following are set 
+%%  in the individual manual files:
+%\newcommand{\semesterYear}{2018}
+%\newcommand{\semesterDate}{Fall 2018}
+%\newcommand{\semesterCourseShort}{Chemistry 127}
+%\newcommand{\semesterStart}{August 28, 2018}
+
+% Just a little check to make sure things don't break. 
+\iftoggle{InstructorManual}{%
+	\toggletrue{TAManual}
+}{}
+% Instructors:
+\iftoggle{InstructorManual}{%
+	\newcommand{\semesterCourse}{\semesterCourseShort\\Instructor Manual}
+}{%
+	\iftoggle{TAManual}{%
+		\newcommand{\semesterCourse}{\semesterCourseShort\\TA Manual}
+	}{%
+		\newcommand{\semesterCourse}{\semesterCourseShort\\ Manual}
+
+	}
+}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\titleformat{\chapter}{\normalfont\huge}{\thechapter.}{20pt}{\huge\uppercase}
+
+\pagestyle{fancy}
+\fancyhead{} % clear all header fields
+\fancyhead[RO,LE]{\slshape \rightmark}
+\fancyhead[LE,RO]{\slshape \leftmark}
+\fancyfoot{} % clear all footer fields
+\fancyfoot[RO,LE]{\thepage}
+\fancyfoot[CO,CE]{\sc\semesterCourse}
+\fancyfoot[RE,LO]{\semesterDate}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\renewcommand{\chaptermark}[1]{\markboth{\thechapter.\space#1}{}} 
+
+%% Make the chapter pages fancy, too. 
+\makeatletter
+\let\ps@plain\ps@fancy
+\makeatother
+
+
+
+%% Intentionally Blank Pages
+\makeatletter
+    \def\cleardoublepage{\clearpage%
+        \if@twoside
+            \ifodd\c@page\else
+                \hfill
+                \begin{center}
+                \Large\sc{This page intentionally left blank.}
+                \end{center}
+                \vspace{\fill}
+                \newpage
+                \if@twocolumn\hbox{}\newpage\fi
+            \fi
+        \fi
+    }
+\makeatother
+
+%% Create a Chapter without a Chapter Page
+\makeatletter
+\newcommand{\unchapter}[1]{%
+  \begingroup
+  \let\@makechapterhead\@gobble % make \@makechapterhead do nothing
+  \chapter{#1}
+  \thispagestyle{fancy}
+  \endgroup
+}
+\makeatother
+
+%% Create a Chapter in ToC without linebreak
+\makeatletter
+\newcommand{\unbreakchapter}[1]{%
+  \begingroup
+  \addtocounter{chapter}{1}
+  \addcontentsline{toc}{chapter}{\numberline{\thechapter}#1}
+  \section*{\thechapter. #1}
+  \markboth{\thechapter. #1}{}
+  \endgroup
+}
+\makeatother
+
+%% Create Ability to Make Instructor/TA Manuals with extra pages
+%% The extra pages are extra-numeral (no page numbers)
+\newcounter{mypagecount}% create a new counter
+\setcounter{mypagecount}{0}% set it to something just in case
+\newenvironment{interlude}[1][\unskip]{% create a new environment for the unnumbered section(s)
+% use the same style for subsequent pages in the unnumbered section
+  \cleardoublepage\thispagestyle{empty}% we want this page to be empty (adjust to use a modified page style)
+  \pagestyle{empty}
+  \setcounter{mypagecount}{\value{page}}% use the new counter we created to hold the page count at the start of the unnumbered section
+  }{%
+  \cleardoublepage
+  \setcounter{page}{\value{mypagecount}}% restore the incremented value to the official tally of pages so the page numbering continues correctly
+  }
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Very complicated thing to do both TA and Instructor Manual Stuff
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\TAInstructor}[2]{%
+\iftoggle{TAManual}{%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Beginning of TA Manual Resources  %%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{interlude}[Instructor Resources]
+#1
+\end{interlude}
+	\iftoggle{InstructorManual}{%
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+	%% Beginning of Instructor Manual Resources  %%
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+	\begin{interlude}[TA Resources]
+	#2
+	\end{interlude}
+	}{%
+	}%
+}{%
+}%
+}
